@@ -6,6 +6,7 @@
                 Response: 
                 {
                     album_info: {
+                        album_id: '',
                         album_name: '',
                         album_release: '',
                         album_type: '', 
@@ -13,7 +14,7 @@
                     },
                     artist: {
                         artist_info: {
-                            id: '',
+                            artist_id: '',
                             artist_name: '',
                             artist_bio: '',  
                         },
@@ -23,7 +24,7 @@
                         },
                         followers: {
                             total: '',
-                            get-url: 'https://modsenfy.by/...'
+                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                         }
                     }
                     image: {
@@ -33,6 +34,7 @@
                     tracks: [
                         {
                             track_info: {
+                                track_id: '',
                                 track_name: '',
                                 track_streams: '',
                                 track_genre: '',
@@ -45,7 +47,7 @@
                             artists: [
                                 {
                                     artist_info:{
-
+                                        artist_id: '',
                                         artist_name: '',
                                         artist_bio: '',  
                                     },
@@ -55,7 +57,7 @@
                                     },
                                     followers: {
                                         total: '',
-                                        get-url: 'https://modsenfy.by/...'
+                                        get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                     }
                                 },
                             ]
@@ -68,9 +70,10 @@
         (!done) POST /albums
                 Role: Artist +
                 Body: {
-                    name: '',
+                    album_name: '',
                     tracks: [
                         track_info: {
+                            track_id: '',
                             track_name: '',
                             track_genre: '',
                             track_duration: '',
@@ -80,7 +83,7 @@
                             audio_filename: ''
                         },
                         artists: [
-                            id: ''
+                            artist_id: ''
                         ]
                     ]                
                 }               
@@ -91,9 +94,10 @@
         (!done)	PUT /albums/{id}
                 Role: artist owner +
                 Body: {
-                    name: '',
+                    album_name: '',
                     tracks: [
                         track_info: {
+                            track_id: '',
                             track_name: '',
                             track_genre: '',
                             track_duration: '',
@@ -120,6 +124,7 @@
                     [
                         {
                             album_info: {
+                                album_id: '',
                                 album_name: '',
                                 album_release: '',
                                 album_type: '',
@@ -127,7 +132,7 @@
                             },
                             artist: {
                                 artist_info: {
-                                    id: '',
+                                    artist_id: '',
                                     artist_name: '',
                                     artist_bio: '',  
                                 },
@@ -137,7 +142,7 @@
                                 },
                                 followers: {
                                     total: '',
-                                    get-url: 'https://modsenfy.by/...'
+                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                 }
                             }
                             image: {
@@ -147,6 +152,7 @@
                             tracks: [
                                 {
                                     track_info: {
+                                        track_id: '',
                                         track_name: '',
                                         track_streams: '',
                                         track_genre: '',
@@ -159,7 +165,7 @@
                                     artists: [
                                         {
                                             artist_info:{
-
+                                                artist_id: '',
                                                 artist_name: '',
                                                 artist_bio: '',  
                                             },
@@ -169,7 +175,7 @@
                                             },
                                             followers: {
                                                 total: '',
-                                                get-url: 'https://modsenfy.by/...'
+                                                get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                             }
                                         },
                                     ]
@@ -184,6 +190,7 @@
                 Body: {}
                 Response: {
                     album_info: {
+                        album_id: '',
                         album_name: '',
                         album_release: '',
                         album_type: '', 
@@ -191,7 +198,7 @@
                     },
                     artist: {
                         artist_info: {
-                            id: '',
+                            artist_id: '',
                             artist_name: '',
                             artist_bio: '',  
                         },
@@ -201,7 +208,7 @@
                         },
                         followers: {
                             total: '',
-                            get-url: 'https://modsenfy.by/...'
+                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                         }
                     }
                     image: {
@@ -211,6 +218,7 @@
                     tracks: [
                         {
                             track_info: {
+                                track_id: '',
                                 track_name: '',
                                 track_streams: '',
                                 track_genre: '',
@@ -223,7 +231,7 @@
                             artists: [
                                 {
                                     artist_info:{
-
+                                        artist_id: '',
                                         artist_name: '',
                                         artist_bio: '',  
                                     },
@@ -233,7 +241,7 @@
                                     },
                                     followers: {
                                         total: '',
-                                        get-url: 'https://modsenfy.by/...'
+                                        get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                     }
                                 },
                             ]
@@ -248,6 +256,7 @@
                     [
                         {
                             album_info: {
+                                album_id: '',
                                 album_name: '',
                                 album_release: '',
                                 album_type: '', 
@@ -255,7 +264,7 @@
                             },
                             artist: {
                                 artist_info: {
-                                    id: '',
+                                    artist_id: '',
                                     artist_name: '',
                                     artist_bio: '',  
                                 },
@@ -265,7 +274,7 @@
                                 },
                                 followers: {
                                     total: '',
-                                    get-url: 'https://modsenfy.by/...'
+                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                 }
                             }
                             image: {
@@ -275,6 +284,7 @@
                             tracks: [
                                 {
                                     track_info: {
+                                        track_id: '',
                                         track_name: '',
                                         track_streams: '',
                                         track_genre: '',
@@ -287,7 +297,7 @@
                                     artists: [
                                         {
                                             artist_info:{
-
+                                                artist_id: '',
                                                 artist_name: '',
                                                 artist_bio: '',  
                                             },
@@ -297,7 +307,7 @@
                                             },
                                             followers: {
                                                 total: '',
-                                                get-url: 'https://modsenfy.by/...'
+                                                get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                             }
                                         },
                                     ]
@@ -315,7 +325,7 @@
                 Response: {
                     artist: {
                         artist_info:{
-                            id: '',
+                            artist_id: '',
                             artist_name: '',
                             artist_bio: '',  
                         },
@@ -325,14 +335,17 @@
                         },
                         followers: {
                             total: '',
-                            get-url: 'https://modsenfy.by/...'
+                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                         }
                     }
                     streams: [
                         {
-                            stream_date: '',
+                            stream_info: {
+                                stream_id: '',
+                                stream_date: '',
+                            },
                             listener: {
-                                    user_info:{
+                                user_info:{
                                     user_id: '',
                                     user_nickname: '',
                                 },
@@ -356,7 +369,7 @@
                                 artists: [
                                     {
                                         artist_info:{
-                                            id: '',
+                                            artist_id: '',
                                             artist_name: '',
                                             artist_bio: '',  
                                         },
@@ -366,7 +379,7 @@
                                         },
                                         followers: {
                                             total: '',
-                                            get-url: 'https://modsenfy.by/...'
+                                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                         }
                                     },
                                 ]
@@ -383,7 +396,7 @@
                     Role: Unathorized User
                     Body: 
                     {
-                        user_info:{
+                        user_info: { 
                             user_nickname: '',
                             user_email: '',
                             password_hash: '',
@@ -451,9 +464,9 @@
                     Body: 
                     {
                         user_info:{
+                            user_id: '',
                             user_nickname: '',
                             user_email: '',
-
                             details: {
                                 user_info_lastname: '',
                                 user_info_firstname: '',
@@ -462,7 +475,6 @@
                                 user_info_address: '',
                                 user_info_registration_date: ''
                             },
-                
                         },
                         image: {
                             image_type: '',
@@ -483,7 +495,7 @@
                     Response: 
                     {
                         playlist_info:{
-                            id: '',
+                            artist_id: '',
                             playlist_name: '',
                             playlist_release: '',
                         },
@@ -517,7 +529,7 @@
                                 artists: [
                                     {
                                         artist_info:{
-                                            id: '',
+                                            artist_id: '',
                                             artist_name: '',
                                             artist_bio: '',  
                                         },
@@ -527,7 +539,7 @@
                                         },
                                         followers: {
                                             total: '',
-                                            get-url: 'https://modsenfy.by/...'
+                                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                         }
                                     },
                                 ]
@@ -675,7 +687,7 @@
                         [
                             {
                                 artist_info:{
-                                    id: '',
+                                    artist_id: '',
                                     artist_name: '',
                                     artist_bio: '',  
                                     },
@@ -689,7 +701,6 @@
                                 }
                             }
                         ]
-                        
                 }
 
             Get User's top tracks:
@@ -700,6 +711,7 @@
                         [
                             {
                                 track_info: {
+                                    track_id: '',
                                     track_name: '',
                                     track_streams: '',
                                     track_genre: '',
@@ -712,7 +724,7 @@
                                 artists: [
                                     {
                                         artist_info:{
-                                            id: '',
+                                            artist_id: '',
                                             artist_name: '',
                                             artist_bio: '',  
                                         },
@@ -722,12 +734,13 @@
                                         },
                                         followers: {
                                             total: '',
-                                            get-url: 'https://modsenfy.by/...'
+                                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                         }
                                     },
                                 ]
                                 album: {
                                     album_info: {
+                                        album_id: '',
                                         album_name: '',
                                         album_release: '',
                                         album_type: '', 
@@ -735,7 +748,7 @@
                                     },
                                     artist: {
                                         artist_info: {
-                                            id: '',
+                                            artist_id: '',
                                             artist_name: '',
                                             artist_bio: '',  
                                         },
@@ -745,7 +758,7 @@
                                         },
                                         followers: {
                                             total: '',
-                                            get-url: 'https://modsenfy.by/...'
+                                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                         }
                                     }
                                     image: {
@@ -766,6 +779,7 @@
                         [
                             {
                                 album_info: {
+                                    album_id: '',
                                     album_name: '',
                                     album_release: '',
                                     album_type: '',
@@ -773,7 +787,7 @@
                                 },
                                 artist: {
                                     artist_info: {
-                                        id: '',
+                                        artist_id: '',
                                         artist_name: '',
                                         artist_bio: '',  
                                     },
@@ -783,7 +797,7 @@
                                     },
                                     followers: {
                                         total: '',
-                                        get-url: 'https://modsenfy.by/...'
+                                        get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                     }
                                 }
                                 image: {
@@ -793,6 +807,7 @@
                                 tracks: [
                                     {
                                         track_info: {
+                                            track_id: '',
                                             track_name: '',
                                             track_streams: '',
                                             track_genre: '',
@@ -805,7 +820,7 @@
                                         artists: [
                                             {
                                                 artist_info:{
-
+                                                    artist_id: '',
                                                     artist_name: '',
                                                     artist_bio: '',  
                                                 },
@@ -815,7 +830,7 @@
                                                 },
                                                 followers: {
                                                     total: '',
-                                                    get-url: 'https://modsenfy.by/...'
+                                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                                 }
                                             },
                                         ]
@@ -849,12 +864,12 @@
                         [
                             {
                                 playlist_info:{
-                                    id: '',
+                                    playlist_id: '',
                                     playlist_name: '',
                                     playlist_release: '',
                                 },
                                 owner: {
-                                    user_info:{
+                                    user_info: {
                                         user_id: '',
                                         user_nickname: '',
                                     },
@@ -870,6 +885,7 @@
                                 tracks: [
                                     {
                                         track_info: {
+                                            track_id: '',
                                             track_name: '',
                                             track_streams: '',
                                             track_genre: '',
@@ -882,7 +898,7 @@
                                         artists: [
                                             {
                                                 artist_info:{
-                                                    id: '',
+                                                    artist_id: '',
                                                     artist_name: '',
                                                     artist_bio: '',  
                                                 },
@@ -892,7 +908,7 @@
                                                 },
                                                 followers: {
                                                     total: '',
-                                                    get-url: 'https://modsenfy.by/...'
+                                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                                 }
                                             },
                                         ]
@@ -914,6 +930,7 @@
                         [
                             {
                                 track_info: {
+                                    track_id: '',
                                     track_name: '',
                                     track_streams: '',
                                     track_genre: '',
@@ -926,7 +943,7 @@
                                 artists: [
                                     {
                                         artist_info:{
-                                            id: '',
+                                            artist_id: '',
                                             artist_name: '',
                                             artist_bio: '',  
                                         },
@@ -936,12 +953,13 @@
                                         },
                                         followers: {
                                             total: '',
-                                            get-url: 'https://modsenfy.by/...'
+                                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                         }
                                     },
                                 ]
                                 album: {
                                     album_info: {
+                                        album_id: '',
                                         album_name: '',
                                         album_release: '',
                                         album_type: '', 
@@ -949,7 +967,7 @@
                                     },
                                     artist: {
                                         artist_info: {
-                                            id: '',
+                                            artist_id: '',
                                             artist_name: '',
                                             artist_bio: '',  
                                         },
@@ -959,7 +977,7 @@
                                         },
                                         followers: {
                                             total: '',
-                                            get-url: 'https://modsenfy.by/...'
+                                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                         }
                                     }
                                     image: {
@@ -996,9 +1014,9 @@
                         [
                             {
                                 artist_info:{
-                                id: '',
-                                artist_name: '',
-                                artist_bio: '',  
+                                    artist_id: '',
+                                    artist_name: '',
+                                    artist_bio: '',  
                                 },
                                 image: {
                                     image_type: '',
@@ -1006,7 +1024,7 @@
                                 },
                                 followers: {
                                     total: '',
-                                    get-url: 'https://modsenfy.by/...'
+                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                 }
                             }
                         ]
@@ -1145,19 +1163,23 @@
                     Role: User owner +
                     Body: {}
                     Response: {
-                            listener: {
-                                    user_info:{
-                                    user_id: '',
-                                    user_nickname: '',
-                                },
-                                image: {
-                                    image_type: '',
-                                    image_filename: '',
-                                },
-                            }
-                        [
+                        listener: {
+                            user_info:{
+                                user_id: '',
+                                user_nickname: '',
+                            },
+                            image: {
+                                image_type: '',
+                                image_filename: '',
+                            },
+                        },
+                        streams: [
                             {
-                                stream_date: '',
+                                stream_info: {
+                                    stream_id: '',
+                                    stream_date: '',
+                                },
+                                
                                         
                                 track: {
                                     track_info: {
@@ -1174,7 +1196,7 @@
                                     artists: [
                                         {
                                             artist_info:{
-                                                id: '',
+                                                artist_id: '',
                                                 artist_name: '',
                                                 artist_bio: '',  
                                             },
@@ -1184,7 +1206,7 @@
                                             },
                                             followers: {
                                                 total: '',
-                                                get-url: 'https://modsenfy.by/...'
+                                                get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                             }
                                         },
                                     ]
@@ -1204,9 +1226,9 @@
                 Response:
                 {
                     artist_info:{
-                    id: '',
-                    artist_name: '',
-                    artist_bio: '',  
+                        artist_id: '',
+                        artist_name: '',
+                        artist_bio: '',  
                     },
                     image: {
                         image_type: '',
@@ -1214,7 +1236,7 @@
                     },
                     followers: {
                         total: '',
-                        get-url: 'https://modsenfy.by/...'
+                        get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                     }
                 }
 
@@ -1223,9 +1245,10 @@
                 Role: Admin 
                 Body: 
                 {
-                    artist_info:{                   
-                    artist_name: '',
-                    artist_bio: '',  
+                    artist_info:{    
+                        artist_id: '',               
+                        artist_name: '',
+                        artist_bio: '',  
                     },
                     image: {
                         image_type: '',
@@ -1241,7 +1264,8 @@
                 Role: Artist owner + 
                 Body: 
                 {
-                    artist_info:{                   
+                    artist_info:{   
+                        artist_id: '',                
                         artist_name: '',
                         artist_bio: '',  
                     },
@@ -1264,7 +1288,7 @@
                     [
                         {
                             artist_info:{
-                                id: '',
+                                artist_id: '',
                                 artist_name: '',
                                 artist_bio: '',  
                             },
@@ -1274,7 +1298,7 @@
                             },
                             followers: {
                                 total: '',
-                                get-url: 'https://modsenfy.by/...'
+                                get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                             }
                         }
                     ]
@@ -1295,7 +1319,7 @@
                             },
                             artist: {
                                 artist_info: {
-                                    id: '',
+                                    artist_id: '',
                                     artist_name: '',
                                     artist_bio: '',  
                                 },
@@ -1305,7 +1329,7 @@
                                 },
                                 followers: {
                                     total: '',
-                                    get-url: 'https://modsenfy.by/...'
+                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                 }
                             }
                             image: {
@@ -1315,6 +1339,7 @@
                             tracks: [
                                 {
                                     track_info: {
+                                        track_id: '',
                                         track_name: '',
                                         track_streams: '',
                                         track_genre: '',
@@ -1327,7 +1352,7 @@
                                     artists: [
                                         {
                                             artist_info:{
-
+                                                artist_id: '',
                                                 artist_name: '',
                                                 artist_bio: '',  
                                             },
@@ -1337,7 +1362,7 @@
                                             },
                                             followers: {
                                                 total: '',
-                                                get-url: 'https://modsenfy.by/...'
+                                                get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                             }
                                         },
                                     ]
@@ -1368,7 +1393,7 @@
                             artists: [
                                 {
                                     artist_info:{
-                                        id: '',
+                                        artist_id: '',
                                         artist_name: '',
                                         artist_bio: '',  
                                     },
@@ -1378,12 +1403,13 @@
                                     },
                                     followers: {
                                         total: '',
-                                        get-url: 'https://modsenfy.by/...'
+                                        get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                     }
                                 },
                             ]
                             album: {
                                 album_info: {
+                                    album_id: '',
                                     album_name: '',
                                     album_release: '',
                                     album_type: '', 
@@ -1391,7 +1417,7 @@
                                 },
                                 artist: {
                                     artist_info: {
-                                        id: '',
+                                        artist_id: '',
                                         artist_name: '',
                                         artist_bio: '',  
                                     },
@@ -1401,7 +1427,7 @@
                                     },
                                     followers: {
                                         total: '',
-                                        get-url: 'https://modsenfy.by/...'
+                                        get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                     }
                                 }
                                 image: {
@@ -1422,7 +1448,10 @@
                 Response: {    
                     [
                         {
-                            stream_date: '',
+                            stream_info: {
+                                stream_id: '',
+                                stream_date: '',
+                            },
                             listener: {
                                 user_info: {
                                     user_id: '',
@@ -1449,7 +1478,7 @@
                                 artists: [
                                     {
                                         artist_info:{
-                                            id: '',
+                                            artist_id: '',
                                             artist_name: '',
                                             artist_bio: '',  
                                         },
@@ -1459,7 +1488,7 @@
                                         },
                                         followers: {
                                             total: '',
-                                            get-url: 'https://modsenfy.by/...'
+                                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                         }
                                     },
                                 ]
@@ -1507,7 +1536,7 @@
                 Response:
                 {
                     playlist_info:{
-                        id: '',
+                        playlist_id: '',
                         playlist_name: '',
                         playlist_release: '',
                     },
@@ -1528,6 +1557,7 @@
                     tracks: [
                         {
                             track_info: {
+                                track_id: '',
                                 track_name: '',
                                 track_streams: '',
                                 track_genre: '',
@@ -1540,7 +1570,7 @@
                             artists: [
                                 {
                                     artist_info:{
-                                        id: '',
+                                        artist_id: '',
                                         artist_name: '',
                                         artist_bio: '',  
                                     },
@@ -1550,7 +1580,7 @@
                                     },
                                     followers: {
                                         total: '',
-                                        get-url: 'https://modsenfy.by/...'
+                                        get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                     }
                                 },
                             ]
@@ -1602,7 +1632,7 @@
                         artists: [
                             {
                                 artist_info:{
-                                    id: '',
+                                    artist_id: '',
                                     artist_name: '',
                                     artist_bio: '',  
                                 },
@@ -1612,12 +1642,13 @@
                                 },
                                 followers: {
                                     total: '',
-                                    get-url: 'https://modsenfy.by/...'
+                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                 }
                             },
                         ]
                         album: {
                             album_info: {
+                                album_id: '',
                                 album_name: '',
                                 album_release: '',
                                 album_type: '', 
@@ -1625,7 +1656,7 @@
                             },
                             artist: {
                                 artist_info: {
-                                    id: '',
+                                    artist_id: '',
                                     artist_name: '',
                                     artist_bio: '',  
                                 },
@@ -1635,7 +1666,7 @@
                                 },
                                 followers: {
                                     total: '',
-                                    get-url: 'https://modsenfy.by/...'
+                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                 }
                             }
                             image: {
@@ -1695,7 +1726,10 @@
                 Body: {}
                 Response: {
                     [
-                        stream_date: '',
+                        stream_info: {
+                            stream_id: '',
+                            stream_date: '',
+                        },
                         listener: {
                                 user_info:{
                                 user_id: '',
@@ -1721,7 +1755,7 @@
                             artists: [
                                 {
                                     artist_info:{
-                                        id: '',
+                                        artist_id: '',
                                         artist_name: '',
                                         artist_bio: '',  
                                     },
@@ -1731,12 +1765,13 @@
                                     },
                                     followers: {
                                         total: '',
-                                        get-url: 'https://modsenfy.by/...'
+                                        get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                     }
                                 },
                             ],
                             album: {
                                 album_info: {
+                                    album_id: '',
                                     album_name: '',
                                     album_release: '',
                                     album_type: '', 
@@ -1744,7 +1779,7 @@
                                 },
                                 artist: {
                                     artist_info: {
-                                        id: '',
+                                        artist_id: '',
                                         artist_name: '',
                                         artist_bio: '',  
                                     },
@@ -1754,7 +1789,7 @@
                                     },
                                     followers: {
                                         total: '',
-                                        get-url: 'https://modsenfy.by/...'
+                                        get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                     }
                                 }
                                 image: {
@@ -1777,6 +1812,7 @@
                 albums: [
                     {
                         album_info: {
+                            album_id: '',
                             album_name: '',
                             album_release: '',
                             album_type: '', 
@@ -1784,7 +1820,7 @@
                         },
                         artist: {
                             artist_info: {
-                                id: '',
+                                artist_id: '',
                                 artist_name: '',
                                 artist_bio: '',  
                             },
@@ -1794,7 +1830,7 @@
                             },
                             followers: {
                                 total: '',
-                                get-url: 'https://modsenfy.by/...'
+                                get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                             }
                         }
                         image: {
@@ -1804,6 +1840,7 @@
                         tracks: [
                             {
                                 track_info: {
+                                    track_id: '',
                                     track_name: '',
                                     track_streams: '',
                                     track_genre: '',
@@ -1816,7 +1853,7 @@
                                 artists: [
                                     {
                                         artist_info:{
-
+                                            artist_id: '',
                                             artist_name: '',
                                             artist_bio: '',  
                                         },
@@ -1826,7 +1863,7 @@
                                         },
                                         followers: {
                                             total: '',
-                                            get-url: 'https://modsenfy.by/...'
+                                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                         }
                                     },
                                 ]
@@ -1837,7 +1874,7 @@
                 artists: [
                     {
                         artist_info:{
-                            id: '',
+                            artist_id: '',
                             artist_name: '',
                             artist_bio: '',  
                         },
@@ -1847,14 +1884,14 @@
                         },
                         followers: {
                             total: '',
-                            get-url: 'https://modsenfy.by/...'
+                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                         }
                     }
                 ],
                 playlists: [
                     {
                         playlist_info:{
-                            id: '',
+                            playlist_id: '',
                             playlist_name: '',
                             playlist_release: '',
                         },
@@ -1875,6 +1912,7 @@
                         tracks: [
                             {
                                 track_info: {
+                                    track_id: '',
                                     track_name: '',
                                     track_streams: '',
                                     track_genre: '',
@@ -1887,7 +1925,7 @@
                                 artists: [
                                     {
                                         artist_info:{
-                                            id: '',
+                                            artist_id: '',
                                             artist_name: '',
                                             artist_bio: '',  
                                         },
@@ -1897,7 +1935,7 @@
                                         },
                                         followers: {
                                             total: '',
-                                            get-url: 'https://modsenfy.by/...'
+                                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                         }
                                     },
                                 ]
@@ -1912,6 +1950,7 @@
                 tracks: [
                     {
                         track_info: {
+                            track_id: '',
                             track_name: '',
                             track_streams: '',
                             track_genre: '',
@@ -1924,7 +1963,7 @@
                         artists: [
                             {
                                 artist_info:{
-                                    id: '',
+                                    artist_id: '',
                                     artist_name: '',
                                     artist_bio: '',  
                                 },
@@ -1934,12 +1973,13 @@
                                 },
                                 followers: {
                                     total: '',
-                                    get-url: 'https://modsenfy.by/...'
+                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                 }
                             },
                         ]
                         album: {
                             album_info: {
+                                album_id: '',
                                 album_name: '',
                                 album_release: '',
                                 album_type: '', 
@@ -1947,7 +1987,7 @@
                             },
                             artist: {
                                 artist_info: {
-                                    id: '',
+                                    artist_id: '',
                                     artist_name: '',
                                     artist_bio: '',  
                                 },
@@ -1957,7 +1997,7 @@
                                 },
                                 followers: {
                                     total: '',
-                                    get-url: 'https://modsenfy.by/...'
+                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                 }
                             }
                             image: {
@@ -1976,6 +2016,7 @@
                 Role: Artist
                 Body: {
                     track_info: {
+                        track_id: '',
                         track_name: '',
                         track_genre: '',
                         track_duration: '',
@@ -1999,6 +2040,7 @@
                 Response: 
                 {
                     track_info: {
+                        track_id: '',
                         track_name: '',
                         track_streams: '',
                         track_genre: '',
@@ -2011,7 +2053,7 @@
                     artists: [
                         {
                             artist_info:{
-                                id: '',
+                                artist_id: '',
                                 artist_name: '',
                                 artist_bio: '',  
                             },
@@ -2021,12 +2063,13 @@
                             },
                             followers: {
                                 total: '',
-                                get-url: 'https://modsenfy.by/...'
+                                get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                             }
                         },
                     ]
                     album: {
                         album_info: {
+                            album_id: '',
                             album_name: '',
                             album_release: '',
                             album_type: '', 
@@ -2034,7 +2077,7 @@
                         },
                         artist: {
                             artist_info: {
-                                id: '',
+                                artist_id: '',
                                 artist_name: '',
                                 artist_bio: '',  
                             },
@@ -2044,7 +2087,7 @@
                             },
                             followers: {
                                 total: '',
-                                get-url: 'https://modsenfy.by/...'
+                                get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                             }
                         }
                         image: {
@@ -2059,6 +2102,7 @@
                 Role: Artist owner
                 Body: {
                     track_info: {
+                        track_id: ''
                         track_name: '',
                         track_genre: '',
                         track_duration: '',
@@ -2101,7 +2145,7 @@
                         artists: [
                             {
                                 artist_info:{
-                                    id: '',
+                                    artist_id: '',
                                     artist_name: '',
                                     artist_bio: '',  
                                 },
@@ -2111,12 +2155,13 @@
                                 },
                                 followers: {
                                     total: '',
-                                    get-url: 'https://modsenfy.by/...'
+                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                 }
                             },
-                        ]
+                        ],
                         album: {
                             album_info: {
+                                album_id: '',
                                 album_name: '',
                                 album_release: '',
                                 album_type: '', 
@@ -2124,7 +2169,7 @@
                             },
                             artist: {
                                 artist_info: {
-                                    id: '',
+                                    artist_id: '',
                                     artist_name: '',
                                     artist_bio: '',  
                                 },
@@ -2134,7 +2179,7 @@
                                 },
                                 followers: {
                                     total: '',
-                                    get-url: 'https://modsenfy.by/...'
+                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                 }
                             }
                             image: {
@@ -2165,7 +2210,7 @@
                         artists: [
                             {
                                 artist_info:{
-                                    id: '',
+                                    artist_id: '',
                                     artist_name: '',
                                     artist_bio: '',  
                                 },
@@ -2175,14 +2220,17 @@
                                 },
                                 followers: {
                                     total: '',
-                                    get-url: 'https://modsenfy.by/...'
+                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
                                 }
                             },
                         ]
                     }
                     streams: [                    
                         {
-                            stream_date: '',
+                            stream_info: {
+                                stream_id: '',
+                                stream_date: '',
+                            },
                             listener: {
                                     user_info:{
                                     user_id: '',
@@ -2200,10 +2248,10 @@
 
     ERROR
     {
-    "error": {
-        "status": 400,
-        "message": "string"
-    }
+        "error": {
+            "status": 400,
+            "message": "string"
+        }
     }
 
 
@@ -2215,7 +2263,7 @@
 
     artist: {
         artist_info:{
-            id: '',
+            artist_id: '',
             artist_name: '',
             artist_bio: '',  
         },
@@ -2225,6 +2273,6 @@
         },
         followers: {
             total: '',
-            get-url: 'https://modsenfy.by/...'
+            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
         }
     }
