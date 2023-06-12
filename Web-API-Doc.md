@@ -1,7 +1,23 @@
 
 
-Albums: 
-	Get Album:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        ### ALBUMS
 	(done)	GET /albums/{id}
             Role: Unathorized User +
             Body:{}
