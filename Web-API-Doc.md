@@ -73,7 +73,6 @@
                     album_name: '',
                     tracks: [
                         track_info: {
-                            track_id: '',
                             track_name: '',
                             track_genre: '',
                             track_duration: '',
@@ -97,7 +96,6 @@
                     album_name: '',
                     tracks: [
                         track_info: {
-                            track_id: '',
                             track_name: '',
                             track_genre: '',
                             track_duration: '',
@@ -464,7 +462,6 @@
                     Body: 
                     {
                         user_info:{
-                            user_id: '',
                             user_nickname: '',
                             user_email: '',
                             details: {
@@ -1051,7 +1048,6 @@
                     Role: User owner +
                     Body: {
                         request_info:{
-                            request_id: '',
                             request_artist_name: '',
                             request_artist_bio: '',                                           
                         },
@@ -1245,8 +1241,7 @@
                 Role: Admin 
                 Body: 
                 {
-                    artist_info:{    
-                        artist_id: '',               
+                    artist_info:{             
                         artist_name: '',
                         artist_bio: '',  
                     },
@@ -1264,8 +1259,7 @@
                 Role: Artist owner + 
                 Body: 
                 {
-                    artist_info:{   
-                        artist_id: '',                
+                    artist_info:{     
                         artist_name: '',
                         artist_bio: '',  
                     },
@@ -2016,7 +2010,6 @@
                 Role: Artist
                 Body: {
                     track_info: {
-                        track_id: '',
                         track_name: '',
                         track_genre: '',
                         track_duration: '',
@@ -2102,7 +2095,6 @@
                 Role: Artist owner
                 Body: {
                     track_info: {
-                        track_id: ''
                         track_name: '',
                         track_genre: '',
                         track_duration: '',
