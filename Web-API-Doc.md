@@ -333,10 +333,10 @@
                             "date": "",
                             
                             "listener": {
-                                info:{
-                                    "id": "",
-                                    "nickname": "",
-                                },
+
+                                "id": "",
+                                "nickname": "",
+                                
                                 "image": {
                                     "type": "",
                                     "filename": "",
