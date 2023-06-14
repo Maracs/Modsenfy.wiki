@@ -24,7 +24,7 @@
                         },
                         "followers": {
                             "total": "",
-                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                         }
                     }
                     "image": {
@@ -57,7 +57,7 @@
                                     },
                                     "followers": {
                                         "total": "",
-                                        "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                        "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                     }
                                 },
                             ]
@@ -142,7 +142,7 @@
                                 },
                                 "followers": {
                                     "total": "",
-                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                    "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                 }
                             }
                             "image": {
@@ -173,7 +173,7 @@
                                             },
                                             "followers": {
                                                 "total": "",
-                                                "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                                "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                             }
                                         },
                                     ]
@@ -204,7 +204,7 @@
                         },
                         "followers": {
                             "total": "",
-                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                         }
                     }
                     "image": {
@@ -234,7 +234,7 @@
                                     },
                                     "followers": {
                                         "total": "",
-                                        "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                        "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                     }
                                 },
                             ]
@@ -265,7 +265,7 @@
                                 },
                                 "followers": {
                                     "total": "",
-                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                    "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                 }
                             }
                             "image": {
@@ -297,7 +297,7 @@
                                             },
                                             "followers": {
                                                 "total": "",
-                                                "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                                "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                             }
                                         },
                                     ]
@@ -323,7 +323,7 @@
                         },
                         "followers": {
                             "total": "",
-                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                         }
                     }
                     "streams": [
@@ -367,7 +367,7 @@
                                         },
                                         "followers": {
                                             "total": "",
-                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                         }
                                     },
                                 ]
@@ -495,7 +495,7 @@
                             },
                         },
                         "followers": {
-                            "get-url": "",
+                            "url": "",
                             "total": 0
                         },
                         "tracks": [
@@ -523,7 +523,7 @@
                                         },
                                         "followers": {
                                             "total": "",
-                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                         }
                                     },
                                 ]
@@ -679,7 +679,7 @@
                                 },
                                 "followers": {
                                     "total": "",
-                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                    "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                 }
                             }
                         ]
@@ -715,7 +715,7 @@
                                         },
                                         "followers": {
                                             "total": "",
-                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                         }
                                     },
                                 ]
@@ -739,7 +739,7 @@
                                         },
                                         "followers": {
                                             "total": "",
-                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                         }
                                     }
                                     "image": {
@@ -778,7 +778,7 @@
                                     },
                                     "followers": {
                                         "total": "",
-                                        "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                        "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                     }
                                 }
                                 "image": {
@@ -809,7 +809,7 @@
                                                 },
                                                 "followers": {
                                                     "total": "",
-                                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                                    "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                                 }
                                             },
                                         ]
@@ -857,7 +857,7 @@
                                     },
                                 },
                                 "followers": {
-                                    "get-url": "",
+                                    "url": "",
                                     "total": 0
                                 },
                                 "tracks": [
@@ -885,7 +885,7 @@
                                                 },
                                                 "followers": {
                                                     "total": "",
-                                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                                    "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                                 }
                                             },
                                         ]
@@ -929,7 +929,7 @@
                                         },
                                         "followers": {
                                             "total": "",
-                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                         }
                                     },
                                 ]
@@ -952,7 +952,7 @@
                                         },
                                         "followers": {
                                             "total": "",
-                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                         }
                                     }
                                     "image": {
@@ -998,7 +998,7 @@
                                 },
                                 "followers": {
                                     "total": "",
-                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                    "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                 }
                             }
                         ]
@@ -1177,7 +1177,7 @@
                                             },
                                             "followers": {
                                                 "total": "",
-                                                "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                                "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                             }
                                         },
                                     ]
@@ -1207,7 +1207,7 @@
                     },
                     "followers": {
                         "total": "",
-                        "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                        "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                     }
                 }
 
@@ -1266,7 +1266,7 @@
                         },
                         "followers": {
                             "total": "",
-                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                         }
                     }
                 ]
@@ -1296,7 +1296,7 @@
                             },
                             "followers": {
                                 "total": "",
-                                "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                             }
                         }
                         "image": {
@@ -1327,7 +1327,7 @@
                                         },
                                         "followers": {
                                             "total": "",
-                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                         }
                                     },
                                 ]
@@ -1367,7 +1367,7 @@
                                     },
                                     "followers": {
                                         "total": "",
-                                        "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                        "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                     }
                                 },
                             ]
@@ -1391,7 +1391,7 @@
                                     },
                                     "followers": {
                                         "total": "",
-                                        "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                        "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                     }
                                 }
                                 "image": {
@@ -1449,7 +1449,7 @@
                                         },
                                         "followers": {
                                             "total": "",
-                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                         }
                                     },
                                 ]
@@ -1510,7 +1510,7 @@
                         },
                     },
                     "followers": {
-                        "get-url": "",
+                        "url": "",
                         "total": 0
                     },
                     "tracks": [
@@ -1538,7 +1538,7 @@
                                     },
                                     "followers": {
                                         "total": "",
-                                        "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                        "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                     }
                                 },
                             ]
@@ -1596,7 +1596,7 @@
                                 },
                                 "followers": {
                                     "total": "",
-                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                    "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                 }
                             },
                         ]
@@ -1619,7 +1619,7 @@
                                 },
                                 "followers": {
                                     "total": "",
-                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                    "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                 }
                             }
                             "image": {
@@ -1716,7 +1716,7 @@
                                     },
                                     "followers": {
                                         "total": "",
-                                        "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                        "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                     }
                                 },
                             ],
@@ -1740,7 +1740,7 @@
                                     },
                                     "followers": {
                                         "total": "",
-                                        "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                        "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                     }
                                 }
                                 "image": {
@@ -1778,7 +1778,7 @@
                             },
                             "followers": {
                                 "total": "",
-                                "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                             }
                         }
                         "image": {
@@ -1811,7 +1811,7 @@
                                         },
                                         "followers": {
                                             "total": "",
-                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                         }
                                     },
                                 ]
@@ -1832,7 +1832,7 @@
                         },
                         "followers": {
                             "total": "",
-                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                         }
                     }
                 ],
@@ -1854,7 +1854,7 @@
                             },
                         },
                         "followers": {
-                            "get-url": "",
+                            "url": "",
                             "total": 0
                         },
                         "tracks": [
@@ -1883,7 +1883,7 @@
                                         },
                                         "followers": {
                                             "total": "",
-                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                         }
                                     },
                                 ]
@@ -1920,7 +1920,7 @@
                                 },
                                 "followers": {
                                     "total": "",
-                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                    "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                 }
                             },
                         ]
@@ -1944,7 +1944,7 @@
                                 },
                                 "followers": {
                                     "total": "",
-                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                    "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                 }
                             }
                             "image": {
@@ -2009,7 +2009,7 @@
                             },
                             "followers": {
                                 "total": "",
-                                "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                             }
                         },
                     ]
@@ -2033,7 +2033,7 @@
                             },
                             "followers": {
                                 "total": "",
-                                "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                             }
                         }
                         "image": {
@@ -2100,7 +2100,7 @@
                             },
                             "followers": {
                                 "total": "",
-                                "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                             }
                         },
                     ],
@@ -2124,7 +2124,7 @@
                             },
                             "followers": {
                                 "total": "",
-                                "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                             }
                         }
                         "image": {
@@ -2165,7 +2165,7 @@
                                 },
                                 "followers": {
                                     "total": "",
-                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                    "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                 }
                             },
                         ]
@@ -2217,6 +2217,6 @@
         },
         "followers": {
             "total": "",
-            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
         }
     }
