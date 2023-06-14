@@ -309,72 +309,59 @@
                 
 
         Get Album "streams":
-        (done)    GET /albums/{id}/"streams"?limit={20}&offset={0}
+        (done)    GET /albums/{id}/streams?limit={20}&offset={0}
                 Role: Artist owner +
                 Body: {}
-                Response: {
-                    "artist": {
+                Response: 
+
+                [
+                    {                        
                         "id": "",
-                        "name": "",
-                        "bio": "",  
-                        "image": {
-                            "type": "",
-                            "filename": "",
-                        },
-                        "followers": {
-                            "total": "",
-                            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                        "date": "",
+                        
+                        "listener": {
+
+                            "id": "",
+                            "nickname": "",
+                            
+                            "image": {
+                                "type": "",
+                                "filename": "",
+                            },
+                        }         
+                        "track": {
+                            
+                            "id": "",
+                            "name": "",
+                            "streams": "",
+                            "genre": "",
+                            "duration": "",
+                            "genius": "",                  
+                        
+                            "audio": {
+                                "filename": ""
+                            },
+                            "artists": [
+                                {
+                                    
+                                    "id": "",
+                                    "name": "",
+                                    "bio": "",  
+                                    
+                                    "image": {
+                                        "type": "",
+                                        "filename": "",
+                                    },
+                                    "followers": {
+                                        "total": "",
+                                        "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                    }
+                                },
+                            ]
                         }
                     }
-                    "streams": [
-                        {
-                          
-                            "id": "",
-                            "date": "",
-                            
-                            "listener": {
-
-                                "id": "",
-                                "nickname": "",
-                                
-                                "image": {
-                                    "type": "",
-                                    "filename": "",
-                                },
-                            }         
-                            "track": {
-                                
-                                "id": "",
-                                "name": "",
-                                "streams": "",
-                                "genre": "",
-                                "duration": "",
-                                "genius": "",                  
-                            
-                                "audio": {
-                                    "filename": ""
-                                },
-                                "artists": [
-                                    {
-                                        
-                                        "id": "",
-                                        "name": "",
-                                        "bio": "",  
-                                        
-                                        "image": {
-                                            "type": "",
-                                            "filename": "",
-                                        },
-                                        "followers": {
-                                            "total": "",
-                                            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
-                                        }
-                                    },
-                                ]
-                            }
-                        }
-                    ]
-                }
+                ]
+                
 
 
     Users:
@@ -386,8 +373,8 @@
                     {
                         "nickname": "",
                         "email": "",
-                        passhash: "",
-                        details: {
+                        "passhash": "",
+                        "details": {
                             "lastname": "",
                             "firstname": "",
                             "middlename": "",
@@ -415,7 +402,7 @@
                         "id": "",
                         "nickname": "",
                         "email": "",
-                        details: {
+                        "details": {
                             "lastname": "",
                             "firstname": "",
                             "middlename": "",
@@ -452,7 +439,7 @@
                      
                         "nickname": "",
                         "email": "",
-                        details: {
+                        "details": {
                             "lastname": "",
                             "firstname": "",
                             "middlename": "",
@@ -572,7 +559,7 @@
                                     "id": "",
                                     "nickname": "",
                                     "email": "",
-                                    details: {
+                                    "details": {
                                         "lastname": "",
                                         "firstname": "",
                                         "middlename": "",
@@ -610,7 +597,7 @@
                                 "id": "",
                                 "nickname": "",
                                 "email": "",
-                                details: {
+                                "details": {
                                     "lastname": "",
                                     "firstname": "",
                                     "middlename": "",
@@ -645,7 +632,7 @@
                         "id": "",
                         "nickname": "",
                         "email": "",
-                        details: {
+                        "details": {
                             "lastname": "",
                             "firstname": "",
                             "middlename": "",
@@ -662,7 +649,7 @@
                     } 
 
             Get User's top "artists":
-            (done)	GET /me/top/"artists"
+            (done)	GET /me/top/artists
                     Role: User owner
                     Body: {}
                     Response: 
@@ -1037,7 +1024,7 @@
                             "id": "",
                             "nickname": "",
                             "email": "",
-                            details: {
+                            "details": {
                                 "lastname": "",
                                 "firstname": "",
                                 "middlename": "",
@@ -1075,7 +1062,7 @@
                             "id": "",
                             "nickname": "",
                             "email": "",
-                            details: {
+                            "details": {
                                 "lastname": "",
                                 "firstname": "",
                                 "middlename": "",
@@ -1113,7 +1100,7 @@
                                 "id": "",
                                 "nickname": "",
                                 "email": "",
-                                details: {
+                                "details": {
                                     "lastname": "",
                                     "firstname": "",
                                     "middlename": "",
@@ -1133,7 +1120,7 @@
                     
 
             Get User Stream History:
-            (done)   GET /me/"streams"?limit={20}&offset={0}
+            (done)   GET /me/streams?limit={20}&offset={0}
                     Role: User owner +
                     Body: {}
                     Response: 
@@ -1191,7 +1178,7 @@
 
     Artists:
         Get Artist:
-        (done)	GET /"artists"/{id}
+        (done)	GET /artists/{id}
                 Role: Unathorized User+
                 Body:{}
                 Response:
@@ -1212,7 +1199,7 @@
                 }
 
         Create Artist:
-        (done)	POST /"artists"
+        (done)	POST /artists
                 Role: Admin 
                 Body: 
                 {
@@ -1230,7 +1217,7 @@
                 }
 
         Update Artist:
-        (done)	PUT /"artists"/{id}
+        (done)	PUT /artists/{id}
                 Role: Artist owner + 
                 Body: 
                 {   
@@ -1244,12 +1231,12 @@
                 }
                 Response: {}
         Delete Artist:
-        (done)	DELETE /"artists"/{id}
+        (done)	DELETE /artists/{id}
                 Role: Artist owner + 
                 Body: {}
                 Response: {}
         Get several Artists:
-        (done)	GET /"artists"?ids={1,2,...,k}
+        (done)	GET /artists?ids={1,2,...,k}
                 Role: Unathorized User+
                 Body:{}
                 Response:
@@ -1272,7 +1259,7 @@
                 ]
                 
         Get Artist's Albums: (по жанрам, например)
-        (done)	GET /"artists"/{id}/albums?limit={20}&offset={0}&"type"=[album,single]
+        (done)	GET /artists/{id}/albums?limit={20}&offset={0}&"type"=[album,single]
                 Role: Unathorized User +
                 Body: {}
                 Response: 
@@ -1338,7 +1325,7 @@
             
 
         Get Artist's top Tracks:
-        (done)	GET /"artists"/{id}/top-tracks?limit={20}&offset={0}
+        (done)	GET /artists/{id}/top-tracks?limit={20}&offset={0}
                 Role: Unathorized User +
                 Body: {}
                 Response: 
@@ -1406,7 +1393,7 @@
 
 
         Get Artist Streams:
-        (done)    GET /"artists"/{id}/"streams"?limit={20}&offset={0}
+        (done)    GET /artists/{id}/streams?limit={20}&offset={0}
                 Role: Artist owner +
                 Body: {}
                 Response:  
@@ -1459,7 +1446,7 @@
                 
 
         Get Artist Followers:
-        (done)    GET /"artists"/{id}/followers?limit={20}&offset={0}
+        (done)    GET /artists/{id}/followers?limit={20}&offset={0}
                 Role: Artist owner +
                 Body: {}
                 Response: 
@@ -1646,15 +1633,32 @@
         (done)	GET /playlists/{id}/images
                 Role: Unathorized User +
                 Body: {}
-                Response: {
+                Response: 
                     [
                         "image": {
                             "type": "",
                             "filename": "",
                         }, 
                     ]
-                }
+                
         
+        Get Playlist Followers
+        (done)  GET /playlists/{id}/followers?limit={20}&offset={0}
+                Role: Unathorized User +
+                Body: {}
+                Response: 
+                [
+                     {
+                        "id": "",
+                        "nickname": "",
+
+                        "image": {
+                            "type": "",
+                            "filename": "",
+                        },
+                    }
+                ]
+
         Follow Playlist:
         (done)	POST /playlists/{id}/followers
                 Role: User
@@ -1667,6 +1671,8 @@
                 Body: {}
                 Response: {}
 
+        
+
         Check if Users follow Playlist:
         (done)  GET /playlists/{id}/followers/contains?ids={1,2,...,k}
                 Role: User
@@ -1674,79 +1680,81 @@
                 Response: [boolean, ...]
 
         Get Playlist Streams:
-        (done)    GET /playlists/{id}/"streams"?limit={20}&offset={0}
+        (done)    GET /playlists/{id}/streams?limit={20}&offset={0}
                 Role: User owner
                 Body: {}
                 Response: 
                     [
+                        {
                      
-                        "id": "",
-                        "date": "",
-                        
-                        "listener": {
-
                             "id": "",
-                            "nickname": "",
-
-                            "image": {
-                                "type": "",
-                                "filename": "",
-                            },
-                        }         
-                        "track": {
-                            "id": "",
-                            "name": "",
-                            "streams": "",
-                            "genre": "",
-                            "duration": "",
-                            "genius": "",                  
+                            "date": "",
                             
-                            "audio": {
-                                "filename": ""
-                            },
-                            "artists": [
-                                {
-                                    "id": "",
-                                    "name": "",
-                                    "bio": "",  
-                                
-                                    "image": {
-                                        "type": "",
-                                        "filename": "",
-                                    },
-                                    "followers": {
-                                        "total": "",
-                                        "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
-                                    }
-                                },
-                            ],
-                            "album": {
+                            "listener": {
 
                                 "id": "",
+                                "nickname": "",
+
+                                "image": {
+                                    "type": "",
+                                    "filename": "",
+                                },
+                            }         
+                            "track": {
+                                "id": "",
                                 "name": "",
-                                "release": "",
-                                "type": "", 
-                                "streams": "".
+                                "streams": "",
+                                "genre": "",
+                                "duration": "",
+                                "genius": "",                  
                                 
-                                "artist": {
+                                "audio": {
+                                    "filename": ""
+                                },
+                                "artists": [
+                                    {
+                                        "id": "",
+                                        "name": "",
+                                        "bio": "",  
+                                    
+                                        "image": {
+                                            "type": "",
+                                            "filename": "",
+                                        },
+                                        "followers": {
+                                            "total": "",
+                                            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                        }
+                                    },
+                                ],
+                                "album": {
 
                                     "id": "",
                                     "name": "",
-                                    "bio": "",  
-                                
+                                    "release": "",
+                                    "type": "", 
+                                    "streams": "".
+                                    
+                                    "artist": {
+
+                                        "id": "",
+                                        "name": "",
+                                        "bio": "",  
+                                    
+                                        "image": {
+                                            "type": "",
+                                            "filename": "",
+                                        },
+                                        "followers": {
+                                            "total": "",
+                                            "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                        }
+                                    }
                                     "image": {
                                         "type": "",
-                                        "filename": "",
+                                        "filename": ""
                                     },
-                                    "followers": {
-                                        "total": "",
-                                        "url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
-                                    }
                                 }
-                                "image": {
-                                    "type": "",
-                                    "filename": ""
-                                },
                             }
                         }
                     ]
@@ -2136,7 +2144,7 @@
                 
         
         Get Track Streams:
-        (done)    GET /tracks/{id}/"streams"?limit={20}&offset={0}
+        (done)    GET /tracks/{id}/streams?limit={20}&offset={0}
                 Role: Artist owner +
                 Body: {}
                 Response: {
