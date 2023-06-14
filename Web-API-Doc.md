@@ -5,59 +5,59 @@
                 Body:{}
                 Response: 
                 {
-                    album_info: {
-                        album_id: '',
-                        album_name: '',
-                        album_release: '',
-                        album_type: '', 
-                        album_streams: ''
-                    },
-                    artist: {
-                        artist_info: {
-                            artist_id: '',
-                            artist_name: '',
-                            artist_bio: '',  
+                  
+                    "id": "",
+                    "name": "",
+                    "release": "",
+                    "type": "", 
+                    "streams": ""
+                
+                    "artist": {
+                        
+                        "id": "",
+                        "name": "",
+                        "bio": "",  
+                    
+                        "image": {
+                            "type": "",
+                            "filename": "",
                         },
-                        image: {
-                            image_type: '',
-                            image_filename: '',
-                        },
-                        followers: {
-                            total: '',
-                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                        "followers": {
+                            "total": "",
+                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                         }
                     }
-                    image: {
-                        image_type: '',
-                        image_filename: ''
+                    "image": {
+                        "type": "",
+                        "filename": ""
                     },
-                    tracks: [
+                    "tracks": [
                         {
-                            track_info: {
-                                track_id: '',
-                                track_name: '',
-                                track_streams: '',
-                                track_genre: '',
-                                track_duration: '',
-                                track_genius: '',                  
+                            
+                            "id": "",
+                            "name": "",
+                            "streams": "",
+                            "genre": "",
+                            "duration": "",
+                            "genius": "",                  
+                        
+                            "audio": {
+                                "filename": ""
                             },
-                            audio: {
-                                audio_filename: ''
-                            },
-                            artists: [
+                            "artists": [
                                 {
-                                    artist_info:{
-                                        artist_id: '',
-                                        artist_name: '',
-                                        artist_bio: '',  
+                                    
+                                    "id": "",
+                                    "name": "",
+                                    "bio": "",  
+                                    
+                                    "image": {
+                                        "type": "",
+                                        "filename": "",
                                     },
-                                    image: {
-                                        image_type: '',
-                                        image_filename: '',
-                                    },
-                                    followers: {
-                                        total: '',
-                                        get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                    "followers": {
+                                        "total": "",
+                                        "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                     }
                                 },
                             ]
@@ -70,43 +70,45 @@
         (!done) POST /albums
                 Role: Artist +
                 Body: {
-                    album_name: '',
-                    tracks: [
-                        track_info: {
-                            track_name: '',
-                            track_genre: '',
-                            track_duration: '',
-                            track_genius: '',
-                        },
-                        audio: {   //TODO
-                            audio_filename: ''
-                        },
-                        artists: [
-                            artist_id: ''
-                        ]
+                    "name": "",
+                    "tracks": [
+                        {
+                            "name": "",
+                            "genre": "",
+                            "duration": "",
+                            "genius": "",
+                        
+                            "audio": {   //TODO
+                                "filename": ""
+                            },
+                            "artists": [
+                                "id": ""
+                            ]
+                        }
                     ]                
                 }               
                 Response: {
-                    id: ''
+                    "id": ""
                 }
         Update Album:
         (!done)	PUT /albums/{id}
                 Role: artist owner +
                 Body: {
-                    album_name: '',
-                    tracks: [
-                        track_info: {
-                            track_name: '',
-                            track_genre: '',
-                            track_duration: '',
-                            track_genius: '',
-                        },
-                        audio: {   //TODO
-                            audio_filename: ''
-                        },
-                        artists: [
-                            id: ''
-                        ]
+                    "name": "",
+                    "tracks": [
+                        {
+                            "name": "",
+                            "genre": "",
+                            "duration": "",
+                            "genius": "",
+                            
+                            "audio": {   //TODO
+                                "filename": ""
+                            },
+                            "artists": [
+                                "id": ""
+                            ]
+                        }
                     ]                
                 }  
         Delete Album:
@@ -118,62 +120,60 @@
         (done)	GET /albums?ids={1,2,...,k}
             Role: Unathorized User +
             Body: {}
-            Response: {
+            Response: 
                     [
                         {
-                            album_info: {
-                                album_id: '',
-                                album_name: '',
-                                album_release: '',
-                                album_type: '',
-                                album_streams: '' 
-                            },
-                            artist: {
-                                artist_info: {
-                                    artist_id: '',
-                                    artist_name: '',
-                                    artist_bio: '',  
+                            
+                            "id": "",
+                            "name": "",
+                            "release": "",
+                            "type": "",
+                            "streams": "" 
+                        
+                            "artist": {
+                                
+                                "id": "",
+                                "name": "",
+                                "bio": "",  
+                            
+                                "image": {
+                                    "type": "",
+                                    "filename": "",
                                 },
-                                image: {
-                                    image_type: '',
-                                    image_filename: '',
-                                },
-                                followers: {
-                                    total: '',
-                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                "followers": {
+                                    "total": "",
+                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                 }
                             }
-                            image: {
-                                image_type: '',
-                                image_filename: ''
+                            "image": {
+                                "type": "",
+                                "filename": ""
                             },
-                            tracks: [
+                            "tracks": [
                                 {
-                                    track_info: {
-                                        track_id: '',
-                                        track_name: '',
-                                        track_streams: '',
-                                        track_genre: '',
-                                        track_duration: '',
-                                        track_genius: '',                  
+                                    "id": "",
+                                    "name": "",
+                                    "streams": "",
+                                    "genre": "",
+                                    "duration": "",
+                                    "genius": "",                  
+                                    
+                                    "audio": {
+                                        "filename": ""
                                     },
-                                    audio: {
-                                        audio_filename: ''
-                                    },
-                                    artists: [
-                                        {
-                                            artist_info:{
-                                                artist_id: '',
-                                                artist_name: '',
-                                                artist_bio: '',  
+                                    "artists": [
+                                        {                                        
+                                            "id": "",
+                                            "name": "",
+                                            "bio": "",  
+                                          
+                                            "image": {
+                                                "type": "",
+                                                "filename": "",
                                             },
-                                            image: {
-                                                image_type: '',
-                                                image_filename: '',
-                                            },
-                                            followers: {
-                                                total: '',
-                                                get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                            "followers": {
+                                                "total": "",
+                                                "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                             }
                                         },
                                     ]
@@ -181,65 +181,60 @@
                             ]
                         }
                     ]
-                }
+                
         Get Album Tracks:
         (done)	GET /albums/{id}/tracks?limit={20}&offset={0}
                 Role: Unathorized User +
                 Body: {}
                 Response: {
-                    album_info: {
-                        album_id: '',
-                        album_name: '',
-                        album_release: '',
-                        album_type: '', 
-                        album_streams: ''
-                    },
-                    artist: {
-                        artist_info: {
-                            artist_id: '',
-                            artist_name: '',
-                            artist_bio: '',  
+                    
+                    "id": "",
+                    "name": "",
+                    "release": "",
+                    "type": "", 
+                    "streams": "",
+                    
+                    "artist": {
+                        "id": "",
+                        "name": "",
+                        "bio": "",  
+                        "image": {
+                            "type": "",
+                            "filename": "",
                         },
-                        image: {
-                            image_type: '',
-                            image_filename: '',
-                        },
-                        followers: {
-                            total: '',
-                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                        "followers": {
+                            "total": "",
+                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                         }
                     }
-                    image: {
-                        image_type: '',
-                        image_filename: ''
+                    "image": {
+                        "type": "",
+                        "filename": ""
                     },
-                    tracks: [
+                    "tracks": [
                         {
-                            track_info: {
-                                track_id: '',
-                                track_name: '',
-                                track_streams: '',
-                                track_genre: '',
-                                track_duration: '',
-                                track_genius: '',                  
+                            "id": "",
+                            "name": "",
+                            "streams": "",
+                            "genre": "",
+                            "duration": "",
+                            "genius": "",                  
+                           
+                            "audio": {
+                                "filename": ""
                             },
-                            audio: {
-                                audio_filename: ''
-                            },
-                            artists: [
+                            "artists": [
                                 {
-                                    artist_info:{
-                                        artist_id: '',
-                                        artist_name: '',
-                                        artist_bio: '',  
+                                    "id": "",
+                                    "name": "",
+                                    "bio": "",  
+                                    "image": {
+                                        "type": "",
+                                        "filename": "",
                                     },
-                                    image: {
-                                        image_type: '',
-                                        image_filename: '',
-                                    },
-                                    followers: {
-                                        total: '',
-                                        get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                    "followers": {
+                                        "total": "",
+                                        "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                     }
                                 },
                             ]
@@ -250,62 +245,59 @@
         (done)	GET /albums/new-releases?limit={20}&offset={0}
                 Role: Unathorized User +
                 Body: {}
-                Response: {
+                Response: 
                     [
                         {
-                            album_info: {
-                                album_id: '',
-                                album_name: '',
-                                album_release: '',
-                                album_type: '', 
-                                album_streams: ''
-                            },
-                            artist: {
-                                artist_info: {
-                                    artist_id: '',
-                                    artist_name: '',
-                                    artist_bio: '',  
+                            "id": "",
+                            "name": "",
+                            "release": "",
+                            "type": "", 
+                            "streams": ""
+                        
+                            "artist": {
+                               
+                                "id": "",
+                                "name": "",
+                                "bio": "",  
+                                "image": {
+                                    "type": "",
+                                    "filename": "",
                                 },
-                                image: {
-                                    image_type: '',
-                                    image_filename: '',
-                                },
-                                followers: {
-                                    total: '',
-                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                "followers": {
+                                    "total": "",
+                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                 }
                             }
-                            image: {
-                                image_type: '',
-                                image_filename: ''
+                            "image": {
+                                "type": "",
+                                "filename": ""
                             },
-                            tracks: [
+                            "tracks": [
                                 {
-                                    track_info: {
-                                        track_id: '',
-                                        track_name: '',
-                                        track_streams: '',
-                                        track_genre: '',
-                                        track_duration: '',
-                                        track_genius: '',                  
+                                    "id": "",
+                                    "name": "",
+                                    "streams": "",
+                                    "genre": "",
+                                    "duration": "",
+                                    "genius": "",                  
+                               
+                                    "audio": {
+                                        "filename": ""
                                     },
-                                    audio: {
-                                        audio_filename: ''
-                                    },
-                                    artists: [
+                                    "artists": [
                                         {
-                                            artist_info:{
-                                                artist_id: '',
-                                                artist_name: '',
-                                                artist_bio: '',  
+                                            
+                                            "id": "",
+                                            "name": "",
+                                            "bio": "",  
+                                        
+                                            "image": {
+                                                "type": "",
+                                                "filename": "",
                                             },
-                                            image: {
-                                                image_type: '',
-                                                image_filename: '',
-                                            },
-                                            followers: {
-                                                total: '',
-                                                get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                            "followers": {
+                                                "total": "",
+                                                "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                             }
                                         },
                                     ]
@@ -313,71 +305,69 @@
                             ]
                         }
                     ]
-                }
+                
                 
 
-        Get Album Streams:
-        (done)    GET /albums/{id}/streams?limit={20}&offset={0}
+        Get Album "streams":
+        (done)    GET /albums/{id}/"streams"?limit={20}&offset={0}
                 Role: Artist owner +
                 Body: {}
                 Response: {
-                    artist: {
-                        artist_info:{
-                            artist_id: '',
-                            artist_name: '',
-                            artist_bio: '',  
+                    "artist": {
+                        "id": "",
+                        "name": "",
+                        "bio": "",  
+                        "image": {
+                            "type": "",
+                            "filename": "",
                         },
-                        image: {
-                            image_type: '',
-                            image_filename: '',
-                        },
-                        followers: {
-                            total: '',
-                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                        "followers": {
+                            "total": "",
+                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                         }
                     }
-                    streams: [
+                    "streams": [
                         {
-                            stream_info: {
-                                stream_id: '',
-                                stream_date: '',
-                            },
-                            listener: {
-                                user_info:{
-                                    user_id: '',
-                                    user_nickname: '',
+                          
+                            "id": "",
+                            "date": "",
+                            
+                            "listener": {
+                                info:{
+                                    "id": "",
+                                    "nickname": "",
                                 },
-                                image: {
-                                    image_type: '',
-                                    image_filename: '',
+                                "image": {
+                                    "type": "",
+                                    "filename": "",
                                 },
                             }         
-                            track: {
-                                track_info: {
-                                    track_id: '',
-                                    track_name: '',
-                                    track_streams: '',
-                                    track_genre: '',
-                                    track_duration: '',
-                                    track_genius: '',                  
+                            "track": {
+                                
+                                "id": "",
+                                "name": "",
+                                "streams": "",
+                                "genre": "",
+                                "duration": "",
+                                "genius": "",                  
+                            
+                                "audio": {
+                                    "filename": ""
                                 },
-                                audio: {
-                                    audio_filename: ''
-                                },
-                                artists: [
+                                "artists": [
                                     {
-                                        artist_info:{
-                                            artist_id: '',
-                                            artist_name: '',
-                                            artist_bio: '',  
+                                        
+                                        "id": "",
+                                        "name": "",
+                                        "bio": "",  
+                                        
+                                        "image": {
+                                            "type": "",
+                                            "filename": "",
                                         },
-                                        image: {
-                                            image_type: '',
-                                            image_filename: '',
-                                        },
-                                        followers: {
-                                            total: '',
-                                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                        "followers": {
+                                            "total": "",
+                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                         }
                                     },
                                 ]
@@ -394,26 +384,25 @@
                     Role: Unathorized User
                     Body: 
                     {
-                        user_info: { 
-                            user_nickname: '',
-                            user_email: '',
-                            password_hash: '',
-                            details: {
-                                user_info_lastname: '',
-                                user_info_firstname: '',
-                                user_info_middlename: '',
-                                user_info_phone: '',
-                                user_info_address: '',
-                                user_info_registration_date: ''
-                            },
+                        "nickname": "",
+                        "email": "",
+                        passhash: "",
+                        details: {
+                            "lastname": "",
+                            "firstname": "",
+                            "middlename": "",
+                            "phone": "",
+                            "address": "",
+                            "registration_date": ""
                         },
-                        image: {
-                            image_type: '',
-                            image_filename: '',
+
+                        "image": {
+                            "type": "",
+                            "filename": "",
                         }
                     } 
                     Response: {
-                        id: ''
+                        "id": ""
                     }
 
             Get User's profile:
@@ -422,23 +411,23 @@
                     Body:{}
                     Response:
                     {
-                        user_info:{
-                            user_id: '',
-                            user_nickname: '',
-                            user_email: '',
-                            details: {
-                                user_info_lastname: '',
-                                user_info_firstname: '',
-                                user_info_middlename: '',
-                                user_info_phone: '',
-                                user_info_address: '',
-                                user_info_registration_date: ''
-                            },
-                            role: ''
+              
+                        "id": "",
+                        "nickname": "",
+                        "email": "",
+                        details: {
+                            "lastname": "",
+                            "firstname": "",
+                            "middlename": "",
+                            "phone": "",
+                            "address": "",
+                            "registration_date": ""
                         },
-                        image: {
-                            image_type: '',
-                            image_filename: '',
+                        role: "",
+                    
+                        "image": {
+                            "type": "",
+                            "filename": "",
                         }
                     } 
 
@@ -446,13 +435,12 @@
                     Body:{}
                     Response:
                     {
-                        user_info:{
-                            user_id: '',
-                            user_nickname: '',
-                        },
-                        image: {
-                            image_type: '',
-                            image_filename: '',
+                        "id": "",
+                        "nickname": "",
+
+                        "image": {
+                            "type": "",
+                            "filename": "",
                         },
                     }
 
@@ -461,21 +449,21 @@
                     Role: User owner +
                     Body: 
                     {
-                        user_info:{
-                            user_nickname: '',
-                            user_email: '',
-                            details: {
-                                user_info_lastname: '',
-                                user_info_firstname: '',
-                                user_info_middlename: '',
-                                user_info_phone: '',
-                                user_info_address: '',
-                                user_info_registration_date: ''
-                            },
+                     
+                        "nickname": "",
+                        "email": "",
+                        details: {
+                            "lastname": "",
+                            "firstname": "",
+                            "middlename": "",
+                            "phone": "",
+                            "address": "",
+                            "registration_date": ""
                         },
-                        image: {
-                            image_type: '',
-                            image_filename: '',
+                      
+                        "image": {
+                            "type": "",
+                            "filename": "",
                         }
                     } 
                     Response: {}
@@ -491,152 +479,150 @@
                     Body: {}
                     Response: 
                     {
-                        playlist_info:{
-                            artist_id: '',
-                            playlist_name: '',
-                            playlist_release: '',
-                        },
-                        owner: {
-                            user_info:{
-                                user_id: '',
-                                user_nickname: '',
+                  
+                        "id": "",
+                        "name": "",
+                        "release": "",
+                       
+                        "owner": {
+                           
+                            "id": "",
+                            "nickname": "",
+                            
+                            "image": {
+                                "type": "",
+                                "filename": "",
                             },
-                            image: {
-                                image_type: '',
-                                image_filename: '',
-                            },
                         },
-                        followers: {
-                            get-url: '',
-                            total: 0
+                        "followers": {
+                            "get-url": "",
+                            "total": 0
                         },
-                        tracks: [
+                        "tracks": [
                             {
-                                track_info: {
-                                    track_id: '',
-                                    track_name: '',
-                                    track_streams: '',
-                                    track_genre: '',
-                                    track_duration: '',
-                                    track_genius: '',                  
+                                "id": "",
+                                "name": "",
+                                "streams": "",
+                                "genre": "",
+                                "duration": "",
+                                "genius": "",                  
+                                
+                                "audio": {
+                                    "filename": ""
                                 },
-                                audio: {
-                                    audio_filename: ''
-                                },
-                                artists: [
+                                "artists": [
                                     {
-                                        artist_info:{
-                                            artist_id: '',
-                                            artist_name: '',
-                                            artist_bio: '',  
+                                        
+                                        "id": "",
+                                        "name": "",
+                                        "bio": "",  
+                                        
+                                        "image": {
+                                            "type": "",
+                                            "filename": "",
                                         },
-                                        image: {
-                                            image_type: '',
-                                            image_filename: '',
-                                        },
-                                        followers: {
-                                            total: '',
-                                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                        "followers": {
+                                            "total": "",
+                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                         }
                                     },
                                 ]
                             }
                         ],
-                        image: {
-                            image_type: '',
-                            image_filename: '',
+                        "image": {
+                            "type": "",
+                            "filename": "",
                         },
                     }
             Create User's Playlist:
             (done)	POST /users/{id}/playlists
                     Role: User owner +
                     Body: {
-                        playlist_name: '',
-                        image: {
-                            image_type: '',
-                            image_filename: '',
+                        "name": "",
+                        "image": {
+                            "type": "",
+                            "filename": "",
                         },
                     }
                     Response: {
-                        id: ''
+                        "id": ""
                     }
 
             
             Get Several Request:
-            (done)    GET /users/requests?limit={20}&offset={0}&status={accepted|declined|processing}
+            (done)    GET /users/requests?limit={20}&offset={0}&"status"={accepted|declined|processing}
                     Role: User owner & admin
                     Body: {}
-                    Response: {
+                    Response: 
                         [
                             {
-                                request_info:{
-                                    request_id: '',
-                                    request_artist_name: '',
-                                    request_artist_bio: '',
-                                    request_time: '', 
-                                    request_status: '',                                              
-                                },
-                                artist_image: {
-                                    image_type: '',
-                                    image_filename: '',
-                                },
-                                user: {
-                                    user_info:{
-                                        user_id: '',
-                                        user_nickname: '',
-                                        user_email: '',
-                                        details: {
-                                            user_info_lastname: '',
-                                            user_info_firstname: '',
-                                            user_info_middlename: '',
-                                            user_info_phone: '',
-                                            user_info_address: '',
-                                            user_info_registration_date: ''
-                                        },
                             
+                                "id": "",
+                                "name": "",
+                                "bio": "",
+                                "time": "", 
+                                "status": "",                                              
+                               
+                                "image": {
+                                    "type": "",
+                                    "filename": "",
+                                },
+                                "user": {
+                                   
+                                    "id": "",
+                                    "nickname": "",
+                                    "email": "",
+                                    details: {
+                                        "lastname": "",
+                                        "firstname": "",
+                                        "middlename": "",
+                                        "phone": "",
+                                        "address": "",
+                                        "registration_date": ""
                                     },
-                                    image: {
-                                        image_type: '',
-                                        image_filename: '',
+
+                                    
+                                    "image": {
+                                        "type": "",
+                                        "filename": "",
                                     }
                                 }
                             }
                         ]
-                    }
+                    
             Get Request:
             (done)    GET /users/requests/{id}
                     Role: User owner & Admin
                     Body: {}
                     Response: {
-                        request_info:{
-                            request_id: '',
-                            request_artist_name: '',
-                            request_artist_bio: '',
-                            request_time: '', 
-                            request_status: '',                                              
+                            "id": "",
+                            "name": "",
+                            "bio": "",
+                            "time": "", 
+                            "status": "",                                              
+                        
+                        "image": {
+                            "type": "",
+                            "filename": "",
                         },
-                        artist_image: {
-                            image_type: '',
-                            image_filename: '',
-                        },
-                        user: {
-                            user_info:{
-                                user_id: '',
-                                user_nickname: '',
-                                user_email: '',
+                        "user": {
+
+                                "id": "",
+                                "nickname": "",
+                                "email": "",
                                 details: {
-                                    user_info_lastname: '',
-                                    user_info_firstname: '',
-                                    user_info_middlename: '',
-                                    user_info_phone: '',
-                                    user_info_address: '',
-                                    user_info_registration_date: ''
+                                    "lastname": "",
+                                    "firstname": "",
+                                    "middlename": "",
+                                    "phone": "",
+                                    "address": "",
+                                    "registration_date": ""
                                 },
                     
-                            },
-                            image: {
-                                image_type: '',
-                                image_filename: '',
+                            
+                            "image": {
+                                "type": "",
+                                "filename": "",
                             }
                         }
                     }
@@ -645,7 +631,7 @@
             (done)    POST /users/requests/{id}/managing
                     Role: Admin
                     Body: {
-                        answer: '{accept/decline}'
+                        "answer": '{accept/decline}'
                     }
                     Response: {}
 
@@ -656,178 +642,174 @@
                     Body:{}
                     Response:
                     {
-                        user_info:{
-                            user_id: '',
-                            user_nickname: '',
-                            user_email: '',
-                            details: {
-                                user_info_lastname: '',
-                                user_info_firstname: '',
-                                user_info_middlename: '',
-                                user_info_phone: '',
-                                user_info_address: '',
-                                user_info_registration_date: ''
-                            },
-                            role: ''
+                        "id": "",
+                        "nickname": "",
+                        "email": "",
+                        details: {
+                            "lastname": "",
+                            "firstname": "",
+                            "middlename": "",
+                            "phone": "",
+                            "address": "",
+                            "registration_date": ""
                         },
-                        image: {
-                            image_type: '',
-                            image_filename: '',
+                        role: "",
+
+                        "image": {
+                            "type": "",
+                            "filename": "",
                         }
                     } 
 
-            Get User's top artists:
-            (done)	GET /me/top/artists
+            Get User's top "artists":
+            (done)	GET /me/top/"artists"
                     Role: User owner
                     Body: {}
-                    Response: { 
+                    Response: 
                         [
                             {
-                                artist_info:{
-                                    artist_id: '',
-                                    artist_name: '',
-                                    artist_bio: '',  
-                                    },
-                                image: {
-                                    image_type: '',
-                                    image_filename: '',
+                          
+                                "id": "",
+                                "name": "",
+                                "bio": "",  
+                                    
+                                "image": {
+                                    "type": "",
+                                    "filename": "",
                                 },
-                                followers: {
-                                    total: '',
-                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                "followers": {
+                                    "total": "",
+                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                 }
                             }
                         ]
-                }
-
-            Get User's top tracks:
+                
+            Get User's top "tracks":
             (done)	GET /me/top/tracks
                     Role: User owner +
                     Body: {}
-                    Response: {
+                    Response: 
                         [
                             {
-                                track_info: {
-                                    track_id: '',
-                                    track_name: '',
-                                    track_streams: '',
-                                    track_genre: '',
-                                    track_duration: '',
-                                    track_genius: '',
+                              
+                                    "id": "",
+                                    "name": "",
+                                    "streams": "",
+                                    "genre": "",
+                                    "duration": "",
+                                    "genius": "",
+                               
+                                "audio": {
+                                    "filename": ""
                                 },
-                                audio: {
-                                    audio_filename: ''
-                                },
-                                artists: [
+                                "artists": [
                                     {
-                                        artist_info:{
-                                            artist_id: '',
-                                            artist_name: '',
-                                            artist_bio: '',  
+                                        
+                                        "id": "",
+                                        "name": "",
+                                        "bio": "",  
+                                        
+                                        "image": {
+                                            "type": "",
+                                            "filename": "",
                                         },
-                                        image: {
-                                            image_type: '',
-                                            image_filename: '',
-                                        },
-                                        followers: {
-                                            total: '',
-                                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                        "followers": {
+                                            "total": "",
+                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                         }
                                     },
                                 ]
-                                album: {
-                                    album_info: {
-                                        album_id: '',
-                                        album_name: '',
-                                        album_release: '',
-                                        album_type: '', 
-                                        album_streams: ''
-                                    },
-                                    artist: {
-                                        artist_info: {
-                                            artist_id: '',
-                                            artist_name: '',
-                                            artist_bio: '',  
+                                "album": {
+                                    
+                                    "id": "",
+                                    "name": "",
+                                    "release": "",
+                                    "type": "", 
+                                    "streams": "",
+                                    
+                                    "artist": {
+
+                                        "id": "",
+                                        "name": "",
+                                        "bio": "",  
+                                       
+                                        "image": {
+                                            "type": "",
+                                            "filename": "",
                                         },
-                                        image: {
-                                            image_type: '',
-                                            image_filename: '',
-                                        },
-                                        followers: {
-                                            total: '',
-                                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                        "followers": {
+                                            "total": "",
+                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                         }
                                     }
-                                    image: {
-                                        image_type: '',
-                                        image_filename: ''
+                                    "image": {
+                                        "type": "",
+                                        "filename": ""
                                     },
                                 }
 
                             }
                         ]
-                    }
+                    
 
             Get User's saved Albums:
             (done)	GET /me/albums?limit={20}&offset={0}
                     Role: User owner +
                     Body: {}
-                    Response: {
+                    Response: 
                         [
                             {
-                                album_info: {
-                                    album_id: '',
-                                    album_name: '',
-                                    album_release: '',
-                                    album_type: '',
-                                    album_streams: '' 
-                                },
-                                artist: {
-                                    artist_info: {
-                                        artist_id: '',
-                                        artist_name: '',
-                                        artist_bio: '',  
+
+                                "id": "",
+                                "name": "",
+                                "release": "",
+                                "type": "",
+                                "streams": "" 
+
+                                "artist": {
+
+                                    "id": "",
+                                    "name": "",
+                                    "bio": "",  
+
+                                    "image": {
+                                        "type": "",
+                                        "filename": "",
                                     },
-                                    image: {
-                                        image_type: '',
-                                        image_filename: '',
-                                    },
-                                    followers: {
-                                        total: '',
-                                        get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                    "followers": {
+                                        "total": "",
+                                        "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                     }
                                 }
-                                image: {
-                                    image_type: '',
-                                    image_filename: ''
+                                "image": {
+                                    "type": "",
+                                    "filename": ""
                                 },
-                                tracks: [
+                                "tracks": [
                                     {
-                                        track_info: {
-                                            track_id: '',
-                                            track_name: '',
-                                            track_streams: '',
-                                            track_genre: '',
-                                            track_duration: '',
-                                            track_genius: '',                  
+                                            "id": "",
+                                            "name": "",
+                                            "streams": "",
+                                            "genre": "",
+                                            "duration": "",
+                                            "genius": "",                  
+                                        "audio": {
+                                            "filename": ""
                                         },
-                                        audio: {
-                                            audio_filename: ''
-                                        },
-                                        artists: [
+                                        "artists": [
                                             {
-                                                artist_info:{
-                                                    artist_id: '',
-                                                    artist_name: '',
-                                                    artist_bio: '',  
+
+                                                "id": "",
+                                                "name": "",
+                                                "bio": "",  
+
+                                                "image": {
+                                                    "type": "",
+                                                    "filename": "",
                                                 },
-                                                image: {
-                                                    image_type: '',
-                                                    image_filename: '',
-                                                },
-                                                followers: {
-                                                    total: '',
-                                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                                "followers": {
+                                                    "total": "",
+                                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                                 }
                                             },
                                         ]
@@ -835,7 +817,7 @@
                                 ]
                             }
                         ]
-                    }
+                    
 
             Check User's saved Albums:
             (done)	GET /me/albums/contains?ids={1,2,...,k}
@@ -857,134 +839,130 @@
             (done)	GET /me/playlists?limit={20}&offset={0}
                     Role: Unathorized User +
                     Body: {}
-                    Response: {
+                    Response: 
                         [
                             {
-                                playlist_info:{
-                                    playlist_id: '',
-                                    playlist_name: '',
-                                    playlist_release: '',
-                                },
-                                owner: {
-                                    user_info: {
-                                        user_id: '',
-                                        user_nickname: '',
+                                "id": "",
+                                "name": "",
+                                "release": "",
+                                
+                                "owner": {
+
+                                        "id": "",
+                                        "nickname": "",
+
+                                    "image": {
+                                        "type": "",
+                                        "filename": "",
                                     },
-                                    image: {
-                                        image_type: '',
-                                        image_filename: '',
-                                    },
                                 },
-                                followers: {
-                                    get-url: '',
-                                    total: 0
+                                "followers": {
+                                    "get-url": "",
+                                    "total": 0
                                 },
-                                tracks: [
+                                "tracks": [
                                     {
-                                        track_info: {
-                                            track_id: '',
-                                            track_name: '',
-                                            track_streams: '',
-                                            track_genre: '',
-                                            track_duration: '',
-                                            track_genius: '',                  
+                                        "id": "",
+                                        "name": "",
+                                        "streams": "",
+                                        "genre": "",
+                                        "duration": "",
+                                        "genius": "",                  
+
+                                        "audio": {
+                                            "filename": ""
                                         },
-                                        audio: {
-                                            audio_filename: ''
-                                        },
-                                        artists: [
+                                        "artists": [
                                             {
-                                                artist_info:{
-                                                    artist_id: '',
-                                                    artist_name: '',
-                                                    artist_bio: '',  
+
+                                                "id": "",
+                                                "name": "",
+                                                "bio": "",  
+                                                
+                                                "image": {
+                                                    "type": "",
+                                                    "filename": "",
                                                 },
-                                                image: {
-                                                    image_type: '',
-                                                    image_filename: '',
-                                                },
-                                                followers: {
-                                                    total: '',
-                                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                                "followers": {
+                                                    "total": "",
+                                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                                 }
                                             },
                                         ]
                                     }
                                 ],
-                                image: {
-                                    image_type: '',
-                                    image_filename: '',
+                                "image": {
+                                    "type": "",
+                                    "filename": "",
                                 },
                             }
                         ]
-                    }
+                    
 
             Get User's Tracks:
             (done)	GET /me/tracks?limit={20}&offset={0}
                     Role: User owner +
                     Body: {}
-                    Response: {
+                    Response: 
                         [
                             {
-                                track_info: {
-                                    track_id: '',
-                                    track_name: '',
-                                    track_streams: '',
-                                    track_genre: '',
-                                    track_duration: '',
-                                    track_genius: '',
+                                "id": "",
+                                "name": "",
+                                "streams": "",
+                                "genre": "",
+                                "duration": "",
+                                "genius": "",
+
+                                "audio": {
+                                    "filename": ""
                                 },
-                                audio: {
-                                    audio_filename: ''
-                                },
-                                artists: [
+                                "artists": [
                                     {
-                                        artist_info:{
-                                            artist_id: '',
-                                            artist_name: '',
-                                            artist_bio: '',  
+
+                                        "id": "",
+                                        "name": "",
+                                        "bio": "",  
+
+                                        "image": {
+                                            "type": "",
+                                            "filename": "",
                                         },
-                                        image: {
-                                            image_type: '',
-                                            image_filename: '',
-                                        },
-                                        followers: {
-                                            total: '',
-                                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                        "followers": {
+                                            "total": "",
+                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                         }
                                     },
                                 ]
-                                album: {
-                                    album_info: {
-                                        album_id: '',
-                                        album_name: '',
-                                        album_release: '',
-                                        album_type: '', 
-                                        album_streams: ''
-                                    },
-                                    artist: {
-                                        artist_info: {
-                                            artist_id: '',
-                                            artist_name: '',
-                                            artist_bio: '',  
+                                "album": {
+                                        "id": "",
+                                        "name": "",
+                                        "release": "",
+                                        "type": "", 
+                                        "streams": ""
+
+                                    "artist": {
+
+                                        "id": "",
+                                        "name": "",
+                                        "bio": "",  
+
+                                        "image": {
+                                            "type": "",
+                                            "filename": "",
                                         },
-                                        image: {
-                                            image_type: '',
-                                            image_filename: '',
-                                        },
-                                        followers: {
-                                            total: '',
-                                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                        "followers": {
+                                            "total": "",
+                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                         }
                                     }
-                                    image: {
-                                        image_type: '',
-                                        image_filename: ''
+                                    "image": {
+                                        "type": "",
+                                        "filename": ""
                                     },
                                 }
                             }
                         ]
-                    }
+                    
             Save Tracks for User:
             (done)	PUT /me/tracks?ids={1,2,...,k}
                     Role: User owner +
@@ -1007,25 +985,24 @@
             (done)	GET /me/following?limit={20}&offset={0}
                     Role: User owner +
                     Body: {}
-                    Response: {
+                    Response: 
                         [
                             {
-                                artist_info:{
-                                    artist_id: '',
-                                    artist_name: '',
-                                    artist_bio: '',  
+                                "id": "",
+                                "name": "",
+                                "bio": "",  
+                                
+                                "image": {
+                                    "type": "",
+                                    "filename": "",
                                 },
-                                image: {
-                                    image_type: '',
-                                    image_filename: '',
-                                },
-                                followers: {
-                                    total: '',
-                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                "followers": {
+                                    "total": "",
+                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                 }
                             }
                         ]
-                    }
+                    
             Follow Artists:
             (done)	PUT /me/following?ids={1,2,...,k}
                 Role: User owner +
@@ -1046,33 +1023,33 @@
             Create Request:
             (done)    POST /me/become-artist
                     Role: User owner +
-                    Body: {
-                        request_info:{
-                            request_artist_name: '',
-                            request_artist_bio: '',                                           
+                    Body: 
+                    {
+                        "name": "",
+                        "bio": "",                                           
+                        
+                        "image": {
+                            "type": "",
+                            "filename": "",
                         },
-                        artist_image: {
-                            image_type: '',
-                            image_filename: '',
-                        },
-                        user: {
-                            user_info:{
-                                user_id: '',
-                                user_nickname: '',
-                                user_email: '',
-                                details: {
-                                    user_info_lastname: '',
-                                    user_info_firstname: '',
-                                    user_info_middlename: '',
-                                    user_info_phone: '',
-                                    user_info_address: '',
-                                    user_info_registration_date: ''
-                                },
-                    
+                        "user": {
+
+                            "id": "",
+                            "nickname": "",
+                            "email": "",
+                            details: {
+                                "lastname": "",
+                                "firstname": "",
+                                "middlename": "",
+                                "phone": "",
+                                "address": "",
+                                "registration_date": ""
                             },
-                            image: {
-                                image_type: '',
-                                image_filename: '',
+                    
+                          
+                            "image": {
+                                "type": "",
+                                "filename": "",
                             }
                         }
                     }
@@ -1081,128 +1058,126 @@
             (done)  GET /me/become-artist/{id}
                     Role: User owner +
                     Body: {}
-                    Response: {
-                        request_info:{
-                            request_id: '',
-                            request_artist_name: '',
-                            request_artist_bio: '',   
-                            request_status: '',                                        
+                    Response: 
+                    {
+
+                        "id": "",
+                        "name": "",
+                        "bio": "",   
+                        "status": "",                                        
+
+                        "image": {
+                            "type": "",
+                            "filename": "",
                         },
-                        artist_image: {
-                            image_type: '',
-                            image_filename: '',
-                        },
-                        user: {
-                            user_info:{
-                                user_id: '',
-                                user_nickname: '',
-                                user_email: '',
-                                details: {
-                                    user_info_lastname: '',
-                                    user_info_firstname: '',
-                                    user_info_middlename: '',
-                                    user_info_phone: '',
-                                    user_info_address: '',
-                                    user_info_registration_date: ''
-                                },
-                    
+                        "user": {
+                           
+                            "id": "",
+                            "nickname": "",
+                            "email": "",
+                            details: {
+                                "lastname": "",
+                                "firstname": "",
+                                "middlename": "",
+                                "phone": "",
+                                "address": "",
+                                "registration_date": ""
                             },
-                            image: {
-                                image_type: '',
-                                image_filename: '',
+                
+                            
+                            "image": {
+                                "type": "",
+                                "filename": "",
                             }
                         }
                     }
             Get Several Request:
-            (done)    GET /me/become-artist?limit={20}&offset={0}&status={accepted|declined|processing}
+            (done)    GET /me/become-artist?limit={20}&offset={0}&"status"={accepted|declined|processing}
                 Role: User owner +
                     Body: {}
-                    Response: {
-                        [
-                            {
-                                request_info:{
-                                    request_id: '',
-                                    request_artist_name: '',
-                                    request_artist_bio: '',  
-                                    request_status: '',                                            
+                    Response: 
+                    [
+                        {
+
+                            "id": "",
+                            "name": "",
+                            "bio": "",  
+                            "status": "",                                            
+
+                            "image": {
+                                "type": "",
+                                "filename": "",
+                            },
+                            "user": {
+
+                                "id": "",
+                                "nickname": "",
+                                "email": "",
+                                details: {
+                                    "lastname": "",
+                                    "firstname": "",
+                                    "middlename": "",
+                                    "phone": "",
+                                    "address": "",
+                                    "registration_date": ""
                                 },
-                                artist_image: {
-                                    image_type: '',
-                                    image_filename: '',
-                                },
-                                user: {
-                                    user_info:{
-                                        user_id: '',
-                                        user_nickname: '',
-                                        user_email: '',
-                                        details: {
-                                            user_info_lastname: '',
-                                            user_info_firstname: '',
-                                            user_info_middlename: '',
-                                            user_info_phone: '',
-                                            user_info_address: '',
-                                            user_info_registration_date: ''
-                                        },
+                        
                             
-                                    },
-                                    image: {
-                                        image_type: '',
-                                        image_filename: '',
-                                    }
+                                "image": {
+                                    "type": "",
+                                    "filename": "",
                                 }
                             }
-                        ]
-                    }
+                        }
+                    ]
+                    
 
             Get User Stream History:
-            (done)   GET /me/streams?limit={20}&offset={0}
+            (done)   GET /me/"streams"?limit={20}&offset={0}
                     Role: User owner +
                     Body: {}
-                    Response: {
-                        listener: {
-                            user_info:{
-                                user_id: '',
-                                user_nickname: '',
-                            },
-                            image: {
-                                image_type: '',
-                                image_filename: '',
+                    Response: 
+                    {
+                        "listener": {
+                            
+                            "id": "",
+                            "nickname": "",
+                         
+                            "image": {
+                                "type": "",
+                                "filename": "",
                             },
                         },
-                        streams: [
+                        "streams": [
                             {
-                                stream_info: {
-                                    stream_id: '',
-                                    stream_date: '',
-                                },
-                                
+                                "id": "",
+                                "date": "", 
                                         
-                                track: {
-                                    track_info: {
-                                        track_id: '',
-                                        track_name: '',
-                                        track_streams: '',
-                                        track_genre: '',
-                                        track_duration: '',
-                                        track_genius: '',                  
+                                "track": {
+
+                                    "id": "",
+                                    "name": "",
+                                    "streams": "",
+                                    "genre": "",
+                                    "duration": "",
+                                    "genius": "",                  
+
+                                    "audio": {
+                                        "filename": ""
                                     },
-                                    audio: {
-                                        audio_filename: ''
-                                    },
-                                    artists: [
+                                    "artists": [
                                         {
-                                            artist_info:{
-                                                artist_id: '',
-                                                artist_name: '',
-                                                artist_bio: '',  
+                                            "id": "",
+                                            "name": "",
+                                            "bio": "",  
+
+                                            "image": {
+                                                "type": "",
+                                                "filename": "",
                                             },
-                                            image: {
-                                                image_type: '',
-                                                image_filename: '',
-                                            },
-                                            followers: {
-                                                total: '',
-                                                get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                            "followers": {
+                                                "total": "",
+                                                "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                             }
                                         },
                                     ]
@@ -1216,310 +1191,301 @@
 
     Artists:
         Get Artist:
-        (done)	GET /artists/{id}
+        (done)	GET /"artists"/{id}
                 Role: Unathorized User+
                 Body:{}
                 Response:
                 {
-                    artist_info:{
-                        artist_id: '',
-                        artist_name: '',
-                        artist_bio: '',  
+
+                    "id": "",
+                    "name": "",
+                    "bio": "",  
+                
+                    "image": {
+                        "type": "",
+                        "filename": "",
                     },
-                    image: {
-                        image_type: '',
-                        image_filename: '',
-                    },
-                    followers: {
-                        total: '',
-                        get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                    "followers": {
+                        "total": "",
+                        "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                     }
                 }
 
         Create Artist:
-        (done)	POST /artists
+        (done)	POST /"artists"
                 Role: Admin 
                 Body: 
                 {
-                    artist_info:{             
-                        artist_name: '',
-                        artist_bio: '',  
-                    },
-                    image: {
-                        image_type: '',
-                        image_filename: '',
+          
+                    "name": "",
+                    "bio": "",  
+
+                    "image": {
+                        "type": "",
+                        "filename": "",
                     },                
                 }
                 Response: {
-                    id: ''
+                    "id": ""
                 }
 
         Update Artist:
-        (done)	PUT /artists/{id}
+        (done)	PUT /"artists"/{id}
                 Role: Artist owner + 
                 Body: 
-                {
-                    artist_info:{     
-                        artist_name: '',
-                        artist_bio: '',  
-                    },
-                    image: {
-                        image_type: '',
-                        image_filename: '',
+                {   
+                    "name": "",
+                    "bio": "",  
+                    
+                    "image": {
+                        "type": "",
+                        "filename": "",
                     },                
                 }
                 Response: {}
         Delete Artist:
-        (done)	DELETE /artists/{id}
+        (done)	DELETE /"artists"/{id}
                 Role: Artist owner + 
                 Body: {}
                 Response: {}
         Get several Artists:
-        (done)	GET /artists?ids={1,2,...,k}
+        (done)	GET /"artists"?ids={1,2,...,k}
                 Role: Unathorized User+
                 Body:{}
-                Response:{
-                    [
-                        {
-                            artist_info:{
-                                artist_id: '',
-                                artist_name: '',
-                                artist_bio: '',  
-                            },
-                            image: {
-                                image_type: '',
-                                image_filename: '',
-                            },
-                            followers: {
-                                total: '',
-                                get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
-                            }
+                Response:
+                [
+                    {
+
+                        "id": "",
+                        "name": "",
+                        "bio": "",  
+
+                        "image": {
+                            "type": "",
+                            "filename": "",
+                        },
+                        "followers": {
+                            "total": "",
+                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                         }
-                    ]
-                }
+                    }
+                ]
+                
         Get Artist's Albums: (по жанрам, например)
-        (done)	GET /artists/{id}/albums?limit={20}&offset={0}&type=[album,single]
+        (done)	GET /"artists"/{id}/albums?limit={20}&offset={0}&"type"=[album,single]
                 Role: Unathorized User +
                 Body: {}
-                Response: {
-                    [
-                        {
-                            album_info: {
-                                album_id: '',
-                                album_name: '',
-                                album_release: '',
-                                album_type: '',
-                                album_streams: '' 
+                Response: 
+                [
+                    {
+
+                        "id": "",
+                        "name": "",
+                        "release": "",
+                        "type": "",
+                        "streams": "" ,
+                        
+                        "artist": {
+                            "id": "",
+                            "name": "",
+                            "bio": "",  
+                            
+                            "image": {
+                                "type": "",
+                                "filename": "",
                             },
-                            artist: {
-                                artist_info: {
-                                    artist_id: '',
-                                    artist_name: '',
-                                    artist_bio: '',  
-                                },
-                                image: {
-                                    image_type: '',
-                                    image_filename: '',
-                                },
-                                followers: {
-                                    total: '',
-                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
-                                }
+                            "followers": {
+                                "total": "",
+                                "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                             }
-                            image: {
-                                image_type: '',
-                                image_filename: ''
-                            },
-                            tracks: [
-                                {
-                                    track_info: {
-                                        track_id: '',
-                                        track_name: '',
-                                        track_streams: '',
-                                        track_genre: '',
-                                        track_duration: '',
-                                        track_genius: '',                  
-                                    },
-                                    audio: {
-                                        audio_filename: ''
-                                    },
-                                    artists: [
-                                        {
-                                            artist_info:{
-                                                artist_id: '',
-                                                artist_name: '',
-                                                artist_bio: '',  
-                                            },
-                                            image: {
-                                                image_type: '',
-                                                image_filename: '',
-                                            },
-                                            followers: {
-                                                total: '',
-                                                get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
-                                            }
-                                        },
-                                    ]
-                                }
-                            ]
                         }
-                    ]
-                }
+                        "image": {
+                            "type": "",
+                            "filename": ""
+                        },
+                        "tracks": [
+                            {
+                                    "id": "",
+                                    "name": "",
+                                    "streams": "",
+                                    "genre": "",
+                                    "duration": "",
+                                    "genius": "",                  
+                                
+                                "audio": {
+                                    "filename": ""
+                                },
+                                "artists": [
+                                    {
+                                            "id": "",
+                                            "name": "",
+                                            "bio": "",  
+                                        
+                                        "image": {
+                                            "type": "",
+                                            "filename": "",
+                                        },
+                                        "followers": {
+                                            "total": "",
+                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                                        }
+                                    },
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            
 
         Get Artist's top Tracks:
-        (done)	GET /artists/{id}/top-tracks?limit={20}&offset={0}
+        (done)	GET /"artists"/{id}/top-tracks?limit={20}&offset={0}
                 Role: Unathorized User +
                 Body: {}
-                Response: {
+                Response: 
                     [
                         {
-                            track_info: {
-                                track_id: '',
-                                track_name: '',
-                                track_streams: '',
-                                track_genre: '',
-                                track_duration: '',
-                                track_genius: '',
+                    
+                            "id": "",
+                            "name": "",
+                            "streams": "",
+                            "genre": "",
+                            "duration": "",
+                            "genius": "",
+                        
+                            "audio": {
+                                "filename": ""
                             },
-                            audio: {
-                                audio_filename: ''
-                            },
-                            artists: [
+                            "artists": [
                                 {
-                                    artist_info:{
-                                        artist_id: '',
-                                        artist_name: '',
-                                        artist_bio: '',  
+                                    "id": "",
+                                    "name": "",
+                                    "bio": "",  
+                                    
+                                    "image": {
+                                        "type": "",
+                                        "filename": "",
                                     },
-                                    image: {
-                                        image_type: '',
-                                        image_filename: '',
-                                    },
-                                    followers: {
-                                        total: '',
-                                        get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                    "followers": {
+                                        "total": "",
+                                        "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                     }
                                 },
                             ]
-                            album: {
-                                album_info: {
-                                    album_id: '',
-                                    album_name: '',
-                                    album_release: '',
-                                    album_type: '', 
-                                    album_streams: ''
-                                },
-                                artist: {
-                                    artist_info: {
-                                        artist_id: '',
-                                        artist_name: '',
-                                        artist_bio: '',  
+                            "album": {
+                     
+                                "id": "",
+                                "name": "",
+                                "release": "",
+                                "type": "", 
+                                "streams": ""
+                                
+                                "artist": {
+                                
+                                    "id": "",
+                                    "name": "",
+                                    "bio": "",  
+                                    
+                                    "image": {
+                                        "type": "",
+                                        "filename": "",
                                     },
-                                    image: {
-                                        image_type: '',
-                                        image_filename: '',
-                                    },
-                                    followers: {
-                                        total: '',
-                                        get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                    "followers": {
+                                        "total": "",
+                                        "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                     }
                                 }
-                                image: {
-                                    image_type: '',
-                                    image_filename: ''
+                                "image": {
+                                    "type": "",
+                                    "filename": ""
                                 },
                             }
 
                         }
                     ]
-                }
+                
 
 
         Get Artist Streams:
-        (done)    GET /artists/{id}/streams?limit={20}&offset={0}
+        (done)    GET /"artists"/{id}/"streams"?limit={20}&offset={0}
                 Role: Artist owner +
                 Body: {}
-                Response: {    
+                Response:  
                     [
                         {
-                            stream_info: {
-                                stream_id: '',
-                                stream_date: '',
-                            },
-                            listener: {
-                                user_info: {
-                                    user_id: '',
-                                    user_nickname: '',
-                                },
-                                image: {
-                                    image_type: '',
-                                    image_filename: '',
+                            "id": "",
+                            "date": "",
+                        
+                            "listener": {
+                                "id": "",
+                                "nickname": "",
+                            
+                                "image": {
+                                    "type": "",
+                                    "filename": "",
                                 },
                             }
                                         
-                            track: {
-                                track_info: {
-                                    track_id: '',
-                                    track_name: '',
-                                    track_streams: '',
-                                    track_genre: '',
-                                    track_duration: '',
-                                    track_genius: '',                  
+                            "track": {
+
+                                "id": "",
+                                "name": "",
+                                "streams": "",
+                                "genre": "",
+                                "duration": "",
+                                "genius": "",                  
+                                
+                                "audio": {
+                                    "filename": ""
                                 },
-                                audio: {
-                                    audio_filename: ''
-                                },
-                                artists: [
-                                    {
-                                        artist_info:{
-                                            artist_id: '',
-                                            artist_name: '',
-                                            artist_bio: '',  
+                                "artists": [
+                                    {  
+                                        "id": "",
+                                        "name": "",
+                                        "bio": "",  
+                                        
+                                        "image": {
+                                            "type": "",
+                                            "filename": "",
                                         },
-                                        image: {
-                                            image_type: '',
-                                            image_filename: '',
-                                        },
-                                        followers: {
-                                            total: '',
-                                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                        "followers": {
+                                            "total": "",
+                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                         }
                                     },
                                 ]
                             }
                         }
                     ]
-                }
+                
 
         Get Artist Followers:
-        (done)    GET /artists/{id}/followers?limit={20}&offset={0}
+        (done)    GET /"artists"/{id}/followers?limit={20}&offset={0}
                 Role: Artist owner +
                 Body: {}
-                Response: {
+                Response: 
                     [
                         {
-                            user_info:{
-                                user_id: '',
-                                user_nickname: '',
-                            },
-                            image: {
-                                image_type: '',
-                                image_filename: '',
+                            "id": "",
+                            "nickname": "",
+                        
+                            "image": {
+                                "type": "",
+                                "filename": "",
                             }
                         } 
                     ]
-                }
+                
 
     Genres:
         Get Genres:
         (done)	GET /genres
             Role: Unathorized User +
             Body: {}
-            Response: {
+            Response: 
                 [
-                    genre_name: '',
+                    "name": "",
                 ]
-            }
+            
 
 
     Playlists:
@@ -1529,60 +1495,58 @@
                 Body:{}
                 Response:
                 {
-                    playlist_info:{
-                        playlist_id: '',
-                        playlist_name: '',
-                        playlist_release: '',
-                    },
-                    owner: {
-                        user_info:{
-                            user_id: '',
-                            user_nickname: '',
+                    
+                    "id": "",
+                    "name": "",
+                    "release": "",
+                
+                    "owner": {
+                        "id": "",
+                        "nickname": "",
+                        
+                        "image": {
+                            "type": "",
+                            "filename": "",
                         },
-                        image: {
-                            image_type: '',
-                            image_filename: '',
-                        },
                     },
-                    followers: {
-                        get-url: '',
-                        total: 0
+                    "followers": {
+                        "get-url": "",
+                        "total": 0
                     },
-                    tracks: [
+                    "tracks": [
                         {
-                            track_info: {
-                                track_id: '',
-                                track_name: '',
-                                track_streams: '',
-                                track_genre: '',
-                                track_duration: '',
-                                track_genius: '',                  
+                            "id": "",
+                            "name": "",
+                            "streams": "",
+                            "genre": "",
+                            "duration": "",
+                            "genius": "",                  
+                        
+                            "audio": {
+                                "filename": ""
                             },
-                            audio: {
-                                audio_filename: ''
-                            },
-                            artists: [
+                            "artists": [
                                 {
-                                    artist_info:{
-                                        artist_id: '',
-                                        artist_name: '',
-                                        artist_bio: '',  
+
+                                    "id": "",
+                                    "name": "",
+                                    "bio": "",  
+                                    
+                                    "image": {
+                                        "type": "",
+                                        "filename": "",
                                     },
-                                    image: {
-                                        image_type: '',
-                                        image_filename: '',
-                                    },
-                                    followers: {
-                                        total: '',
-                                        get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                    "followers": {
+                                        "total": "",
+                                        "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                     }
                                 },
                             ]
                         }
                     ],
-                    image: {
-                        image_type: '',
-                        image_filename: '',
+                    "image": {
+                        "type": "",
+                        "filename": "",
                     },
                 }
 
@@ -1590,16 +1554,14 @@
         (done)	PUT /playlists/{id}
                 Role: User owner +
                 Body: {
-                    playlist_info:{
-                        playlist_name: '',
-                    },
+                    "name": "",
                     
-                    tracks: [
-                        track_id: ''
+                    "tracks": [
+                        "id": ""
                     ],
-                    image: {
-                        image_type: '',
-                        image_filename: '',
+                    "image": {
+                        "type": "",
+                        "filename": "",
                     },
                 }
                 Response: {}
@@ -1610,66 +1572,63 @@
                 Role: Unathorized User+
                 Body:{}
                 Response: 
-                {
+                
                     [
-                        track_info: {
-                            track_id: ''
-                            track_name: '',
-                            track_streams: '',
-                            track_genre: '',
-                            track_duration: '',
-                            track_genius: '',
+                        "id": ""
+                        "name": "",
+                        "streams": "",
+                        "genre": "",
+                        "duration": "",
+                        "genius": "",
+                    
+                        "audio": {
+                            "filename": ""
                         },
-                        audio: {
-                            audio_filename: ''
-                        },
-                        artists: [
+                        "artists": [
                             {
-                                artist_info:{
-                                    artist_id: '',
-                                    artist_name: '',
-                                    artist_bio: '',  
+                                "id": "",
+                                "name": "",
+                                "bio": "",  
+                            
+                                "image": {
+                                    "type": "",
+                                    "filename": "",
                                 },
-                                image: {
-                                    image_type: '',
-                                    image_filename: '',
-                                },
-                                followers: {
-                                    total: '',
-                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                "followers": {
+                                    "total": "",
+                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                 }
                             },
                         ]
-                        album: {
-                            album_info: {
-                                album_id: '',
-                                album_name: '',
-                                album_release: '',
-                                album_type: '', 
-                                album_streams: ''
-                            },
-                            artist: {
-                                artist_info: {
-                                    artist_id: '',
-                                    artist_name: '',
-                                    artist_bio: '',  
+                        "album": {
+                            
+                            "id": "",
+                            "name": "",
+                            "release": "",
+                            "type": "", 
+                            "streams": ""
+                            
+                            "artist": {
+                                "id": "",
+                                "name": "",
+                                "bio": "",  
+                                
+                                "image": {
+                                    "type": "",
+                                    "filename": "",
                                 },
-                                image: {
-                                    image_type: '',
-                                    image_filename: '',
-                                },
-                                followers: {
-                                    total: '',
-                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                "followers": {
+                                    "total": "",
+                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                 }
                             }
-                            image: {
-                                image_type: '',
-                                image_filename: ''
+                            "image": {
+                                "type": "",
+                                "filename": ""
                             },
                         }
                     ]
-                }  
+                  
 
         Update (add) Playlist Tracks:
         (done)	POST /playlists/{id}/tracks?ids={1, 2, ..., k}
@@ -1683,15 +1642,15 @@
                 Role: User owner 
                 Body: {}
                 Response: {} 
-        Get Playlist Cover image:
+        Get Playlist Cover Image:
         (done)	GET /playlists/{id}/images
                 Role: Unathorized User +
                 Body: {}
                 Response: {
                     [
-                        image: {
-                            image_type: '',
-                            image_filename: '',
+                        "image": {
+                            "type": "",
+                            "filename": "",
                         }, 
                     ]
                 }
@@ -1715,149 +1674,144 @@
                 Response: [boolean, ...]
 
         Get Playlist Streams:
-        (done)    GET /playlists/{id}/streams?limit={20}&offset={0}
+        (done)    GET /playlists/{id}/"streams"?limit={20}&offset={0}
                 Role: User owner
                 Body: {}
-                Response: {
+                Response: 
                     [
-                        stream_info: {
-                            stream_id: '',
-                            stream_date: '',
-                        },
-                        listener: {
-                                user_info:{
-                                user_id: '',
-                                user_nickname: '',
-                            },
-                            image: {
-                                image_type: '',
-                                image_filename: '',
+                     
+                        "id": "",
+                        "date": "",
+                        
+                        "listener": {
+
+                            "id": "",
+                            "nickname": "",
+
+                            "image": {
+                                "type": "",
+                                "filename": "",
                             },
                         }         
-                        track: {
-                            track_info: {
-                                track_id: '',
-                                track_name: '',
-                                track_streams: '',
-                                track_genre: '',
-                                track_duration: '',
-                                track_genius: '',                  
+                        "track": {
+                            "id": "",
+                            "name": "",
+                            "streams": "",
+                            "genre": "",
+                            "duration": "",
+                            "genius": "",                  
+                            
+                            "audio": {
+                                "filename": ""
                             },
-                            audio: {
-                                audio_filename: ''
-                            },
-                            artists: [
+                            "artists": [
                                 {
-                                    artist_info:{
-                                        artist_id: '',
-                                        artist_name: '',
-                                        artist_bio: '',  
+                                    "id": "",
+                                    "name": "",
+                                    "bio": "",  
+                                
+                                    "image": {
+                                        "type": "",
+                                        "filename": "",
                                     },
-                                    image: {
-                                        image_type: '',
-                                        image_filename: '',
-                                    },
-                                    followers: {
-                                        total: '',
-                                        get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                    "followers": {
+                                        "total": "",
+                                        "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                     }
                                 },
                             ],
-                            album: {
-                                album_info: {
-                                    album_id: '',
-                                    album_name: '',
-                                    album_release: '',
-                                    album_type: '', 
-                                    album_streams: ''
-                                },
-                                artist: {
-                                    artist_info: {
-                                        artist_id: '',
-                                        artist_name: '',
-                                        artist_bio: '',  
+                            "album": {
+
+                                "id": "",
+                                "name": "",
+                                "release": "",
+                                "type": "", 
+                                "streams": "".
+                                
+                                "artist": {
+
+                                    "id": "",
+                                    "name": "",
+                                    "bio": "",  
+                                
+                                    "image": {
+                                        "type": "",
+                                        "filename": "",
                                     },
-                                    image: {
-                                        image_type: '',
-                                        image_filename: '',
-                                    },
-                                    followers: {
-                                        total: '',
-                                        get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                    "followers": {
+                                        "total": "",
+                                        "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                     }
                                 }
-                                image: {
-                                    image_type: '',
-                                    image_filename: ''
+                                "image": {
+                                    "type": "",
+                                    "filename": ""
                                 },
                             }
                         }
                     ]
-                }
+                
 
 
     Search:
         Search for Item:
-        (done)    GET /search?q={name:Abc%date:"mm-dd-yyyy"%genre:rap}
-    &type=["album","artist","playlist","track"]&limit={20}&offset={0}
+        (done)    GET /search?q={"name":Abc%"date":"mm-dd-yyyy"%"genre":rap}
+    &"type"=["album","artist","playlist","track"]&limit={20}&offset={0}
             Role: Unathorized User +
             Body: {}
             Response: {
                 albums: [
                     {
-                        album_info: {
-                            album_id: '',
-                            album_name: '',
-                            album_release: '',
-                            album_type: '', 
-                            album_streams: ''
-                        },
-                        artist: {
-                            artist_info: {
-                                artist_id: '',
-                                artist_name: '',
-                                artist_bio: '',  
+                        "id": "",
+                        "name": "",
+                        "release": "",
+                        "type": "", 
+                        "streams": ""
+                        
+                        "artist": {
+                            "id": "",
+                            "name": "",
+                            "bio": "",  
+                            "image": {
+                                "type": "",
+                                "filename": "",
                             },
-                            image: {
-                                image_type: '',
-                                image_filename: '',
-                            },
-                            followers: {
-                                total: '',
-                                get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                            "followers": {
+                                "total": "",
+                                "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                             }
                         }
-                        image: {
-                            image_type: '',
-                            image_filename: ''
+                        "image": {
+                            "type": "",
+                            "filename": ""
                         },
-                        tracks: [
+                        "tracks": [
                             {
-                                track_info: {
-                                    track_id: '',
-                                    track_name: '',
-                                    track_streams: '',
-                                    track_genre: '',
-                                    track_duration: '',
-                                    track_genius: '',                  
+
+                                "id": "",
+                                "name": "",
+                                "streams": "",
+                                "genre": "",
+                                "duration": "",
+                                "genius": "",                  
+                                
+                                "audio": {
+                                    "filename": ""
                                 },
-                                audio: {
-                                    audio_filename: ''
-                                },
-                                artists: [
+                                "artists": [
                                     {
-                                        artist_info:{
-                                            artist_id: '',
-                                            artist_name: '',
-                                            artist_bio: '',  
+
+                                        "id": "",
+                                        "name": "",
+                                        "bio": "",  
+                                        
+                                        "image": {
+                                            "type": "",
+                                            "filename": "",
                                         },
-                                        image: {
-                                            image_type: '',
-                                            image_filename: '',
-                                        },
-                                        followers: {
-                                            total: '',
-                                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                        "followers": {
+                                            "total": "",
+                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                         }
                                     },
                                 ]
@@ -1865,138 +1819,137 @@
                         ] 
                     }
                 ],
-                artists: [
+                "artists": [
                     {
-                        artist_info:{
-                            artist_id: '',
-                            artist_name: '',
-                            artist_bio: '',  
+
+                        "id": "",
+                        "name": "",
+                        "bio": "",  
+                    
+                        "image": {
+                            "type": "",
+                            "filename": "",
                         },
-                        image: {
-                            image_type: '',
-                            image_filename: '',
-                        },
-                        followers: {
-                            total: '',
-                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                        "followers": {
+                            "total": "",
+                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                         }
                     }
                 ],
-                playlists: [
+                "playlists": [
                     {
-                        playlist_info:{
-                            playlist_id: '',
-                            playlist_name: '',
-                            playlist_release: '',
-                        },
-                        owner: {
-                            user_info:{
-                                user_id: '',
-                                user_nickname: '',
+
+                        "id": "",
+                        "name": "",
+                        "release": "",
+                        
+                        "owner": {
+
+                            "id": "",
+                            "nickname": "",
+                        
+                            "image": {
+                                "type": "",
+                                "filename": "",
                             },
-                            image: {
-                                image_type: '',
-                                image_filename: '',
-                            },
                         },
-                        followers: {
-                            get-url: '',
-                            total: 0
+                        "followers": {
+                            "get-url": "",
+                            "total": 0
                         },
-                        tracks: [
+                        "tracks": [
                             {
-                                track_info: {
-                                    track_id: '',
-                                    track_name: '',
-                                    track_streams: '',
-                                    track_genre: '',
-                                    track_duration: '',
-                                    track_genius: '',                  
+
+                                "id": "",
+                                "name": "",
+                                "streams": "",
+                                "genre": "",
+                                "duration": "",
+                                "genius": "",                  
+                                
+                                "audio": {
+                                    "filename": ""
                                 },
-                                audio: {
-                                    audio_filename: ''
-                                },
-                                artists: [
+                                "artists": [
                                     {
-                                        artist_info:{
-                                            artist_id: '',
-                                            artist_name: '',
-                                            artist_bio: '',  
+
+                                        "id": "",
+                                        "name": "",
+                                        "bio": "",  
+                                        
+                                        "image": {
+                                            "type": "",
+                                            "filename": "",
                                         },
-                                        image: {
-                                            image_type: '',
-                                            image_filename: '',
-                                        },
-                                        followers: {
-                                            total: '',
-                                            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                        "followers": {
+                                            "total": "",
+                                            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                         }
                                     },
                                 ]
                             }
                         ],
-                        image: {
-                            image_type: '',
-                            image_filename: '',
+                        "image": {
+                            "type": "",
+                            "filename": "",
                         },
                     }
                 ],
-                tracks: [
+                "tracks": [
                     {
-                        track_info: {
-                            track_id: '',
-                            track_name: '',
-                            track_streams: '',
-                            track_genre: '',
-                            track_duration: '',
-                            track_genius: '',
+
+                        "id": "",
+                        "name": "",
+                        "streams": "",
+                        "genre": "",
+                        "duration": "",
+                        "genius": "",
+                        
+                        "audio": {
+                            "filename": ""
                         },
-                        audio: {
-                            audio_filename: ''
-                        },
-                        artists: [
+                        "artists": [
                             {
-                                artist_info:{
-                                    artist_id: '',
-                                    artist_name: '',
-                                    artist_bio: '',  
+                                "id": "",
+                                "name": "",
+                                "bio": "",  
+                            
+                                "image": {
+                                    "type": "",
+                                    "filename": "",
                                 },
-                                image: {
-                                    image_type: '',
-                                    image_filename: '',
-                                },
-                                followers: {
-                                    total: '',
-                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                "followers": {
+                                    "total": "",
+                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                 }
                             },
                         ]
-                        album: {
-                            album_info: {
-                                album_id: '',
-                                album_name: '',
-                                album_release: '',
-                                album_type: '', 
-                                album_streams: ''
-                            },
-                            artist: {
-                                artist_info: {
-                                    artist_id: '',
-                                    artist_name: '',
-                                    artist_bio: '',  
+                        "album": {
+
+                            "id": "",
+                            "name": "",
+                            "release": "",
+                            "type": "", 
+                            "streams": ""
+                            
+                            "artist": {
+
+                                "id": "",
+                                "name": "",
+                                "bio": "",  
+                                
+                                "image": {
+                                    "type": "",
+                                    "filename": "",
                                 },
-                                image: {
-                                    image_type: '',
-                                    image_filename: '',
-                                },
-                                followers: {
-                                    total: '',
-                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                "followers": {
+                                    "total": "",
+                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                 }
                             }
-                            image: {
-                                image_type: '',
-                                image_filename: ''
+                            "image": {
+                                "type": "",
+                                "filename": ""
                             },
                         }
                     }
@@ -2009,22 +1962,22 @@
         (done)	POST /tracks
                 Role: Artist
                 Body: {
-                    track_info: {
-                        track_name: '',
-                        track_genre: '',
-                        track_duration: '',
-                        track_genius: '',
+
+                    "name": "",
+                    "genre": "",
+                    "duration": "",
+                    "genius": "",
+                    
+                    "audio": {
+                        "filename": ""
                     },
-                    audio: {
-                        audio_filename: ''
-                    },
-                    artists: [
-                        artist_id: '',
+                    "artists": [
+                        "id": "",
                     ],
-                    album_id: ''
+                    "id": ""
                 }
                 Response: {
-                    id: ''
+                    "id": ""
                 }
         Get Track:
         (done)	GET /tracks/{id}
@@ -2032,60 +1985,60 @@
                 Body:{}
                 Response: 
                 {
-                    track_info: {
-                        track_id: '',
-                        track_name: '',
-                        track_streams: '',
-                        track_genre: '',
-                        track_duration: '',
-                        track_genius: '',
+
+                    "id": "",
+                    "name": "",
+                    "streams": "",
+                    "genre": "",
+                    "duration": "",
+                    "genius": "",
+                
+                    "audio": {
+                        "filename": ""
                     },
-                    audio: {
-                        audio_filename: ''
-                    },
-                    artists: [
+                    "artists": [
                         {
-                            artist_info:{
-                                artist_id: '',
-                                artist_name: '',
-                                artist_bio: '',  
+
+                            "id": "",
+                            "name": "",
+                            "bio": "",  
+                        
+                            "image": {
+                                "type": "",
+                                "filename": "",
                             },
-                            image: {
-                                image_type: '',
-                                image_filename: '',
-                            },
-                            followers: {
-                                total: '',
-                                get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                            "followers": {
+                                "total": "",
+                                "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                             }
                         },
                     ]
-                    album: {
-                        album_info: {
-                            album_id: '',
-                            album_name: '',
-                            album_release: '',
-                            album_type: '', 
-                            album_streams: ''
-                        },
-                        artist: {
-                            artist_info: {
-                                artist_id: '',
-                                artist_name: '',
-                                artist_bio: '',  
+                    "album": {
+
+                        "id": "",
+                        "name": "",
+                        "release": "",
+                        "type": "", 
+                        "streams": ""
+                        
+                        "artist": {
+
+                            "id": "",
+                            "name": "",
+                            "bio": "",  
+                
+                            "image": {
+                                "type": "",
+                                "filename": "",
                             },
-                            image: {
-                                image_type: '',
-                                image_filename: '',
-                            },
-                            followers: {
-                                total: '',
-                                get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                            "followers": {
+                                "total": "",
+                                "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                             }
                         }
-                        image: {
-                            image_type: '',
-                            image_filename: ''
+                        "image": {
+                            "type": "",
+                            "filename": ""
                         },
                     }
 
@@ -2094,22 +2047,22 @@
         (done)	PUT /tracks/{id}
                 Role: Artist owner
                 Body: {
-                    track_info: {
-                        track_name: '',
-                        track_genre: '',
-                        track_duration: '',
-                        track_genius: '',
+
+                    "name": "",
+                    "genre": "",
+                    "duration": "",
+                    "genius": "",
+                
+                    "audio": {
+                        "filename": ""
                     },
-                    audio: {
-                        audio_filename: ''
-                    },
-                    artists: [
-                        artist_id: '',
+                    "artists": [
+                        "id": "",
                     ],
-                    album_id: ''
+                    "id": ""
                 }
                 Response: {
-                    id: ''
+                    "id": ""
                 }
         Delete Track:
         (done)	DELETE /tracks/{id}
@@ -2121,116 +2074,116 @@
                 Role: Unathorized User+
                 Body:{}
                 Response: 
-                {
-                    [
-                        track_info: {
-                            track_id: ''
-                            track_name: '',
-                            track_streams: '',
-                            track_genre: '',
-                            track_duration: '',
-                            track_genius: '',
-                        },
-                        audio: {
-                            audio_filename: ''
-                        },
-                        artists: [
-                            {
-                                artist_info:{
-                                    artist_id: '',
-                                    artist_name: '',
-                                    artist_bio: '',  
-                                },
-                                image: {
-                                    image_type: '',
-                                    image_filename: '',
-                                },
-                                followers: {
-                                    total: '',
-                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
-                                }
+                
+                [
+
+                    "id": ""
+                    "name": "",
+                    "streams": "",
+                    "genre": "",
+                    "duration": "",
+                    "genius": "",
+
+                    "audio": {
+                        "filename": ""
+                    },
+                    "artists": [
+                        {
+
+                            "id": "",
+                            "name": "",
+                            "bio": "",  
+                        
+                            "image": {
+                                "type": "",
+                                "filename": "",
                             },
-                        ],
-                        album: {
-                            album_info: {
-                                album_id: '',
-                                album_name: '',
-                                album_release: '',
-                                album_type: '', 
-                                album_streams: ''
-                            },
-                            artist: {
-                                artist_info: {
-                                    artist_id: '',
-                                    artist_name: '',
-                                    artist_bio: '',  
-                                },
-                                image: {
-                                    image_type: '',
-                                    image_filename: '',
-                                },
-                                followers: {
-                                    total: '',
-                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
-                                }
+                            "followers": {
+                                "total": "",
+                                "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                             }
-                            image: {
-                                image_type: '',
-                                image_filename: ''
+                        },
+                    ],
+                    "album": {
+                
+                        "id": "",
+                            "name": "",
+                            "release": "",
+                            "type": "", 
+                            "streams": ""
+                        
+                        "artist": {
+                            
+                            "id": "",
+                            "name": "",
+                            "bio": "",  
+                        
+                            "image": {
+                                "type": "",
+                                "filename": "",
                             },
+                            "followers": {
+                                "total": "",
+                                "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
+                            }
                         }
-                    ]
-                }  
+                        "image": {
+                            "type": "",
+                            "filename": ""
+                        },
+                    }
+                ]
+                
         
         Get Track Streams:
-        (done)    GET /tracks/{id}/streams?limit={20}&offset={0}
+        (done)    GET /tracks/{id}/"streams"?limit={20}&offset={0}
                 Role: Artist owner +
                 Body: {}
                 Response: {
-                    track: {
-                        track_info: {
-                            track_id: '',
-                            track_name: '',
-                            track_streams: '',
-                            track_genre: '',
-                            track_duration: '',
-                            track_genius: '',                  
+                    "track": {
+
+                        "id": "",
+                        "name": "",
+                        "streams": "",
+                        "genre": "",
+                        "duration": "",
+                        "genius": "",                  
+                        
+                        "audio": {
+                            "filename": ""
                         },
-                        audio: {
-                            audio_filename: ''
-                        },
-                        artists: [
+                        "artists": [
                             {
-                                artist_info:{
-                                    artist_id: '',
-                                    artist_name: '',
-                                    artist_bio: '',  
+
+                                "id": "",
+                                "name": "",
+                                "bio": "",  
+                            
+                                "image": {
+                                    "type": "",
+                                    "filename": "",
                                 },
-                                image: {
-                                    image_type: '',
-                                    image_filename: '',
-                                },
-                                followers: {
-                                    total: '',
-                                    get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+                                "followers": {
+                                    "total": "",
+                                    "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
                                 }
                             },
                         ]
                     }
-                    streams: [                    
+                    "streams": [                    
                         {
-                            stream_info: {
-                                stream_id: '',
-                                stream_date: '',
-                            },
-                            listener: {
-                                    user_info:{
-                                    user_id: '',
-                                    user_nickname: '',
-                                },
-                                image: {
-                                    image_type: '',
-                                    image_filename: '',
+
+                            "id": "",
+                            "date": "",
+                        
+                            "listener": {
+
+                                "id": "",
+                                "nickname": "",
+                            
+                                "image": {
+                                    "type": "",
+                                    "filename": "",
                                 },
                             }                    
                         }
@@ -2248,23 +2201,22 @@
 
 
 
-    image: {
-        image_type: '',
-        image_filename: '',
+    "image": {
+        "type": "",
+        "filename": "",
     },
 
-    artist: {
-        artist_info:{
-            artist_id: '',
-            artist_name: '',
-            artist_bio: '',  
+    "artist": {
+        "id": "",
+        "name": "",
+        "bio": "",  
+
+        "image": {
+            "type": "",
+            "filename": "",
         },
-        image: {
-            image_type: '',
-            image_filename: '',
-        },
-        followers: {
-            total: '',
-            get-url: 'https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}'
+        "followers": {
+            "total": "",
+            "get-url": "https://modsenfy.by/artists/{id}/followers?limit={20}&offset={0}"
         }
     }
